@@ -1,0 +1,439 @@
+{
+  "harmonized_csv_sha256": "b926dc881ee25e00b5b193a73c9b7428f68048867b19c6634e66547784154772",
+  "total_rows": 9471,
+  "D1_BCCD_raw": {
+    "label": "BCCD_raw",
+    "rows": 8441,
+    "studies": 252,
+    "unique_mixes_D1": 3053,
+    "unique_mixes_10": 3003,
+    "age_bucket_rows": {
+      "28d": 3351,
+      "7d": 1327,
+      ">96d": 1014,
+      "90d": 891,
+      "3d": 705,
+      "1d": 437,
+      "56d": 354,
+      "other(2.0)": 139,
+      "14d": 138,
+      "other(63.0)": 29,
+      "other(21.0)": 23,
+      "other(70.0)": 20
+    },
+    "paired_mixes_with_28d_D1": {
+      "1d": 294,
+      "3d": 622,
+      "7d": 1170,
+      "14d": 134,
+      "56d": 314,
+      "90d": 785,
+      "3d_7d_28d": 590
+    },
+    "paired_mixes_with_28d_10": {
+      "1d": 294,
+      "3d": 610,
+      "7d": 1158,
+      "14d": 134,
+      "56d": 302,
+      "90d": 773,
+      "3d_7d_28d": 578
+    },
+    "paired_studies_with_28d": {
+      "1d": 34,
+      "3d": 62,
+      "7d": 124,
+      "14d": 15,
+      "56d": 35,
+      "90d": 85,
+      "3d_7d_28d": 58
+    },
+    "single_age_studies": 88,
+    "eligible_studies_k_and_3_28d": {
+      "1d": {
+        "k=1": 31,
+        "k=2": 31,
+        "k=3": 31,
+        "k=5": 24
+      },
+      "3d": {
+        "k=1": 55,
+        "k=2": 54,
+        "k=3": 54,
+        "k=5": 38
+      },
+      "7d": {
+        "k=1": 111,
+        "k=2": 110,
+        "k=3": 110,
+        "k=5": 87
+      },
+      "14d": {
+        "k=1": 13,
+        "k=2": 13,
+        "k=3": 13,
+        "k=5": 11
+      }
+    },
+    "eligible_studies_strict_distinct3": {
+      "1d": {
+        "k=1": 29,
+        "k=2": 24,
+        "k=3": 22,
+        "k=5": 18
+      },
+      "3d": {
+        "k=1": 48,
+        "k=2": 39,
+        "k=3": 37,
+        "k=5": 28
+      },
+      "7d": {
+        "k=1": 102,
+        "k=2": 89,
+        "k=3": 79,
+        "k=5": 56
+      },
+      "14d": {
+        "k=1": 11,
+        "k=2": 11,
+        "k=3": 10,
+        "k=5": 6
+      }
+    },
+    "shape_counts": {
+      "cube": 5871,
+      "cylinder": 2570
+    },
+    "curing_temp_missing_frac": 0.3906,
+    "curing_RH_missing_frac": 0.3628,
+    "outlier_rows": 7,
+    "raw_differs_from_cube_eq_rows": 2570,
+    "scm_dominant_groups_in_7d28d_studies": {
+      "OPC_only": 10,
+      "slag": 26,
+      "fly_ash": 53,
+      "clay_or_limestone": 29,
+      "silica_fume": 6
+    }
+  },
+  "D1_BCCD_dedup": {
+    "label": "BCCD_dedup",
+    "rows": 8260,
+    "studies": 251,
+    "unique_mixes_D1": 2874,
+    "unique_mixes_10": 2824,
+    "age_bucket_rows": {
+      "28d": 3170,
+      "7d": 1327,
+      ">96d": 1014,
+      "90d": 891,
+      "3d": 705,
+      "1d": 437,
+      "56d": 354,
+      "other(2.0)": 139,
+      "14d": 138,
+      "other(63.0)": 29,
+      "other(21.0)": 23,
+      "other(70.0)": 20
+    },
+    "paired_mixes_with_28d_D1": {
+      "1d": 294,
+      "3d": 622,
+      "7d": 1170,
+      "14d": 134,
+      "56d": 314,
+      "90d": 785,
+      "3d_7d_28d": 590
+    },
+    "paired_mixes_with_28d_10": {
+      "1d": 294,
+      "3d": 610,
+      "7d": 1158,
+      "14d": 134,
+      "56d": 302,
+      "90d": 773,
+      "3d_7d_28d": 578
+    },
+    "paired_studies_with_28d": {
+      "1d": 34,
+      "3d": 62,
+      "7d": 124,
+      "14d": 15,
+      "56d": 35,
+      "90d": 85,
+      "3d_7d_28d": 58
+    },
+    "single_age_studies": 87,
+    "eligible_studies_k_and_3_28d": {
+      "1d": {
+        "k=1": 31,
+        "k=2": 31,
+        "k=3": 31,
+        "k=5": 24
+      },
+      "3d": {
+        "k=1": 55,
+        "k=2": 54,
+        "k=3": 54,
+        "k=5": 38
+      },
+      "7d": {
+        "k=1": 111,
+        "k=2": 110,
+        "k=3": 110,
+        "k=5": 87
+      },
+      "14d": {
+        "k=1": 13,
+        "k=2": 13,
+        "k=3": 13,
+        "k=5": 11
+      }
+    },
+    "eligible_studies_strict_distinct3": {
+      "1d": {
+        "k=1": 29,
+        "k=2": 24,
+        "k=3": 22,
+        "k=5": 18
+      },
+      "3d": {
+        "k=1": 48,
+        "k=2": 39,
+        "k=3": 37,
+        "k=5": 28
+      },
+      "7d": {
+        "k=1": 102,
+        "k=2": 89,
+        "k=3": 79,
+        "k=5": 56
+      },
+      "14d": {
+        "k=1": 11,
+        "k=2": 11,
+        "k=3": 10,
+        "k=5": 6
+      }
+    },
+    "shape_counts": {
+      "cube": 5846,
+      "cylinder": 2414
+    },
+    "curing_temp_missing_frac": 0.3772,
+    "curing_RH_missing_frac": 0.3677,
+    "outlier_rows": 5,
+    "raw_differs_from_cube_eq_rows": 2414,
+    "scm_dominant_groups_in_7d28d_studies": {
+      "OPC_only": 10,
+      "slag": 26,
+      "fly_ash": 53,
+      "clay_or_limestone": 29,
+      "silica_fume": 6
+    }
+  },
+  "D1_UCI": {
+    "label": "UCI",
+    "rows": 1030,
+    "studies": 1,
+    "unique_mixes_D1": 428,
+    "unique_mixes_10": 428,
+    "age_bucket_rows": {
+      "28d": 425,
+      "3d": 134,
+      "7d": 126,
+      ">96d": 114,
+      "56d": 91,
+      "90d": 76,
+      "14d": 62,
+      "1d": 2
+    },
+    "paired_mixes_with_28d_D1": {
+      "1d": 2,
+      "3d": 122,
+      "7d": 115,
+      "14d": 62,
+      "56d": 84,
+      "90d": 68,
+      "3d_7d_28d": 65
+    },
+    "paired_mixes_with_28d_10": {
+      "1d": 2,
+      "3d": 122,
+      "7d": 115,
+      "14d": 62,
+      "56d": 84,
+      "90d": 68,
+      "3d_7d_28d": 65
+    },
+    "paired_studies_with_28d": {
+      "1d": 1,
+      "3d": 1,
+      "7d": 1,
+      "14d": 1,
+      "56d": 1,
+      "90d": 1,
+      "3d_7d_28d": 1
+    },
+    "single_age_studies": 0,
+    "eligible_studies_k_and_3_28d": {
+      "1d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 0,
+        "k=5": 0
+      },
+      "3d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      },
+      "7d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      },
+      "14d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      }
+    },
+    "eligible_studies_strict_distinct3": {
+      "1d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 0,
+        "k=5": 0
+      },
+      "3d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      },
+      "7d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      },
+      "14d": {
+        "k=1": 1,
+        "k=2": 1,
+        "k=3": 1,
+        "k=5": 1
+      }
+    },
+    "shape_counts": {
+      "unknown": 1030
+    },
+    "curing_temp_missing_frac": 1.0,
+    "curing_RH_missing_frac": 1.0,
+    "outlier_rows": 0,
+    "raw_differs_from_cube_eq_rows": 0,
+    "scm_dominant_groups_in_7d28d_studies": {
+      "slag": 1
+    }
+  },
+  "D2_deduplication": {
+    "bccd_total_before": 8441,
+    "uci_total": 1030,
+    "dup_study_id": "10.1016/j.cscm.2024.e03868",
+    "dup_study_rows": 156,
+    "other_rounded_match_rows": 25,
+    "other_rounded_match_studies": {
+      "10.3390/ma14174934": 25
+    },
+    "total_bccd_rows_removed": 181,
+    "bccd_total_after_dedup": 8260,
+    "bccd_studies_before": 252,
+    "bccd_studies_after": 251
+  },
+  "D3_other_corpora_age_check": {
+    "SCM": {
+      "rows": 1134,
+      "columns": [
+        "Cement(kg/m3)",
+        "Water(kg/m3)",
+        "Coarse aggregate(kg/m3)",
+        "Fine aggregate(kg/m3)",
+        "FA (kg/m3)",
+        "SF (kg/m3)",
+        "GGBFS (kg/m3)",
+        "SP (kg/m3)",
+        "source_study_id",
+        "strength_cube_eq",
+        "original_row"
+      ],
+      "age_related_columns": [],
+      "top_age_values": {}
+    },
+    "AAC": {
+      "rows": 700,
+      "columns": [
+        "OPC (kg/m3)",
+        "FA (kg/m3)",
+        "GGBFS (kg/m3)",
+        "SF (kg/m3)",
+        "MK (kg/m3)",
+        "Other SCM (kg/m3)",
+        "Coarse aggregate (kg/m3)",
+        "Fine aggregate (kg in 1m3 mix)",
+        "Total Na2SiO3 (kg in 1m3 of mix)",
+        "Total NaOH (kg in 1m3 mix)",
+        "Additional water (kg in 1m3 mix)",
+        "Superplasticizer (kg in 1m3 mix)",
+        "Total water (in solutions + additional) (kg in 1m3 mix)",
+        "Initial curing time (day) ",
+        "Initial curing temp (C)",
+        "Final curing temp (C)",
+        "source_study_id",
+        "strength_cube_eq",
+        "original_row"
+      ],
+      "age_related_columns": [
+        "Initial curing time (day) ",
+        "Initial curing temp (C)",
+        "Final curing temp (C)"
+      ],
+      "top_age_values": {
+        "": 332,
+        "1.0": 229,
+        "2.0": 64,
+        "0.25": 27,
+        "3.0": 19,
+        "0.666666667": 12,
+        "28.0": 9,
+        "0.333333333": 6,
+        "0.833333333": 1,
+        "4.0": 1
+      }
+    },
+    "RAC": {
+      "rows": 1736,
+      "columns": [
+        "\u03c1-RCA (kg/m3)",
+        "CV-RCA (%)",
+        "W-RCA (%)",
+        "Cement (kg/m3)",
+        "FA (kg/m3)",
+        "GGBS (kg/m3)",
+        "Water (kg/m3)",
+        "Sand (kg/m3)",
+        "CA (kg/m3)",
+        "RAR (%)",
+        "SP (kg/m3)",
+        "strength_cube_eq",
+        "source_study_id",
+        "original_row"
+      ],
+      "age_related_columns": [],
+      "top_age_values": {}
+    }
+  }
+}

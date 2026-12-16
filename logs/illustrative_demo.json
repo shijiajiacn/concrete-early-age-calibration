@@ -1,0 +1,64 @@
+{
+  "input_kind": "Hypothetical example",
+  "warning": "The design average cannot decide whether to add a test. Do not use for engineering acceptance.",
+  "calculation": {
+    "mixtures": 7,
+    "beta7": 0.7788007830714049,
+    "coefficients": [
+      0.43483512908573746,
+      0.3879603418854931,
+      -0.2592523203233159
+    ],
+    "u": {
+      "Illustrative_1": -0.09999999999999998,
+      "Illustrative_2": 0.0,
+      "Illustrative_3": 0.10000000000000009
+    },
+    "z_mean": [
+      3.1520313228561974,
+      3.700743415417188e-17,
+      -0.10118220831858105
+    ],
+    "untested": [
+      {
+        "mix_id": "Illustrative_4",
+        "F28_MPa": 40.0,
+        "B1b_MPa": 40.0,
+        "linear_MPa": 42.41988283843764
+      },
+      {
+        "mix_id": "Illustrative_5",
+        "F28_MPa": 40.0,
+        "B1b_MPa": 40.0,
+        "linear_MPa": 42.41988283843764
+      },
+      {
+        "mix_id": "Illustrative_6",
+        "F28_MPa": 40.0,
+        "B1b_MPa": 40.0,
+        "linear_MPa": 42.41988283843764
+      },
+      {
+        "mix_id": "Illustrative_7",
+        "F28_MPa": 40.0,
+        "B1b_MPa": 40.0,
+        "linear_MPa": 42.41988283843764
+      }
+    ],
+    "B1b_W_hat_MPa2": 16.00000000000001,
+    "B1b_design_gain_hat_3_to_4_MPa2": 1.3333333333333341
+  },
+  "illustrative_self_test": {
+    "passed": true,
+    "hypothetical_fourth_u": 0.2,
+    "fourth_B1b_MPa": 42.0,
+    "hypothetical_remaining_Y28_MPa": [
+      40,
+      42
+    ],
+    "conditional_gains_MPa2": [
+      -4.0,
+      4.0
+    ]
+  }
+}

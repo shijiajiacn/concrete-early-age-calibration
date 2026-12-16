@@ -1,0 +1,97 @@
+{
+  "GXRB": {
+    "name": "GXRB",
+    "n_rows": 1670,
+    "n_unique_mixes": 719,
+    "age_counts_top15": {
+      "28.0": 846,
+      "7.0": 824
+    },
+    "unique_mixes_in_windows": {
+      "7d": 688,
+      "28d": 692,
+      "3d": 0
+    },
+    "paired_mixes_with_28d": {
+      "7d": 661
+    },
+    "paired_3_7_28": 0,
+    "unique_28d_mixes_without_7d": 31,
+    "unique_28d_mixes_without_3d": 692,
+    "overlap_bccd_10col_rounded": 0,
+    "overlap_uci_10col_rounded": 0,
+    "overlap_bccd_7col_rounded": 0,
+    "overlap_uci_7col_rounded": 0,
+    "strength_min_med_max": [
+      4.3,
+      38.1,
+      76.3
+    ],
+    "wb_min_med_max": [
+      0.2552204176334107,
+      0.4401114206128134,
+      1.183673469387755
+    ],
+    "scm_frac_nonzero": 0.3508982035928144,
+    "scm_mean": 0.06186259687355068,
+    "dropped_invalid_rows": 0,
+    "n_rows_with_accelerator_gt0": 38,
+    "sha256": "45f9ca3564f3a1b5bfab4889b9be74f224e042f7b95dbe000ac2c6ea0f161238",
+    "doi": "10.17632/zrsbhndz9f.1",
+    "license": "CC BY 4.0"
+  },
+  "USDOT": {
+    "name": "USDOT",
+    "n_rows": 1430,
+    "n_unique_mixes": 118,
+    "age_counts_top15": {
+      "28.0": 391,
+      "7.0": 381,
+      "14.0": 291,
+      "90.0": 288,
+      "3.0": 76,
+      "4.0": 3
+    },
+    "unique_mixes_in_windows": {
+      "7d": 99,
+      "14d": 74,
+      "28d": 107,
+      "90d": 62,
+      "3d": 32
+    },
+    "paired_mixes_with_28d": {
+      "7d": 89,
+      "14d": 72,
+      "90d": 60,
+      "3d": 31
+    },
+    "paired_3_7_28": 31,
+    "unique_28d_mixes_without_7d": 18,
+    "unique_28d_mixes_without_3d": 76,
+    "overlap_bccd_10col_rounded": 0,
+    "overlap_uci_10col_rounded": 0,
+    "overlap_bccd_7col_rounded": 0,
+    "overlap_uci_7col_rounded": 0,
+    "strength_min_med_max": [
+      8.515028599999999,
+      36.80767626,
+      68.33396635999999
+    ],
+    "wb_min_med_max": [
+      0.32,
+      0.4,
+      0.49000000000000005
+    ],
+    "scm_frac_nonzero": 0.7657342657342657,
+    "scm_mean": 0.22132932496801397,
+    "dropped_invalid_rows": 0,
+    "air_content_min_med_max": [
+      2.1,
+      5.2,
+      8.8
+    ],
+    "sha256": "a7134763271efd34d11bac0ec921da4473b8a3c144c2150a6240ac89981545d3",
+    "doi": "10.17632/pz38ys9pdx.1",
+    "license": "CC BY 4.0"
+  }
+}

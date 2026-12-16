@@ -1,0 +1,13 @@
+# Evidence levels and permissible interpretations
+
+| Level | Estimate and location | Scope |
+|---|---|---|
+| Confirmatory, historical | P1, P2 in e2_main_benchmark.primary_endpoints_bccd, P3 in e4_external_validation.corpora, five Holm values in audit_v11 | Local model, day 7, k=3. Full P1 and reduced matched P2 as implemented. P2 departed from intended replication and tuning. P3 inference is conditional on each dataset. |
+| Exploratory / post hoc | E7, all historical G, BMA, fixed blends, alternative L, finite-population coefficients and diagnostics, comparisons with additive B2 and B3, E4b with BMA | c_bccd, c_external, c_e4b, v11_1_e2, v11_1_e5. BCCD repeated studies and the three historical datasets were available during development. |
+| Exploratory / post hoc | T1 and T2 including USDOT, empirical optima, projection and budget decompositions, trend tests and rate intervals | c_allocation, c_trends, a_b4. Conditional derivations are mathematical identities. Empirical optima use outcomes and are descriptive benchmarks. |
+| Descriptive | Counts, boundary hits, all subgroups with fewer than eight studies, historical E0, E1, E3, E4b and E6 summaries, calibration and uncertainty diagnostics | data_audit, external_d4_audit, e0–e6. Prespecified secondary analyses remain secondary. Small groups receive no tests in the report. |
+| Confirmatory only if eligible | D primary contrasts from the new local lock, d_confirmatory.endpoints | Requires at least 15 distinct eligible studies. If fewer, both contrasts are descriptive. D secondary and retrospective diagnostics are descriptive. |
+
+D completed with 21 study identifiers. The two preregistered contrasts in d_confirmatory.endpoints alone are confirmatory for D. Other D scores, the sample audit, counts, analytic curves, author and source-type summaries, deletion ranges and decompositions in readout.json are descriptive. The additional comparisons in C use training-study cross-validation or previously inspected corpora. Labels in the number map inherit this classification.
+
+The estimator of the design-average value of a fourth test, the conditional sign calculation, the numerical counterexample and the third panel of Fig. 2 were added after D. See marginal.json and audit_core.conditional. Their empirical assessment is exploratory and uses BCCD alone. The two numerical completions in the counterexample are hypothetical. The material-key sensitivity (audit_core.historical_cohort) removes two studies only at aggregation. In readout.D, analytic means use all possible assignments. The two sampled studies retain their original sampled weights and scores in the primary analysis.

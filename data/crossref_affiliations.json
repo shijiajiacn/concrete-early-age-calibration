@@ -1,0 +1,2665 @@
+{
+  "query_date_utc": "2026-12-14T02:22:44.491972+00:00",
+  "total_bccd_studies": 252,
+  "region_counts": {
+    "Europe": 59,
+    "East_Asia": 54,
+    "South_SE_Asia": 46,
+    "MENA": 41,
+    "Oceania_Other": 23,
+    "North_America": 22,
+    "Unknown": 7
+  },
+  "top_countries": {
+    "China": 41,
+    "India": 29,
+    "Turkey": 22,
+    "Australia": 12,
+    "USA": 11,
+    "UK": 11,
+    "Iran": 10,
+    "Canada": 9,
+    "Brazil": 9,
+    "Greece": 7,
+    "South Korea": 7,
+    "France": 7,
+    "Malaysia": 7,
+    "Belgium": 6,
+    "Poland": 6,
+    "Taiwan": 5,
+    "Czechia": 5,
+    "Spain": 4,
+    "Portugal": 4,
+    "Pakistan": 4
+  },
+  "by_doi": {
+    "10.1016/S0008-8846(00)00364-1": {
+      "doi": "10.1016/S0008-8846(00)00364-1",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Sweden",
+      "region": "Europe",
+      "year": 2001,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(00)00372-0": {
+      "doi": "10.1016/S0008-8846(00)00372-0",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2000,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(00)00504-4": {
+      "doi": "10.1016/S0008-8846(00)00504-4",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2001,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(01)00539-7": {
+      "doi": "10.1016/S0008-8846(01)00539-7",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2001,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(01)00592-0": {
+      "doi": "10.1016/S0008-8846(01)00592-0",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2001,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(01)00708-6": {
+      "doi": "10.1016/S0008-8846(01)00708-6",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2002,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(02)00764-0": {
+      "doi": "10.1016/S0008-8846(02)00764-0",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Sweden",
+      "region": "Europe",
+      "year": 2002,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(02)00907-9": {
+      "doi": "10.1016/S0008-8846(02)00907-9",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2002,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(03)00004-8": {
+      "doi": "10.1016/S0008-8846(03)00004-8",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2003,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(03)00007-3": {
+      "doi": "10.1016/S0008-8846(03)00007-3",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2003,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(03)00092-9": {
+      "doi": "10.1016/S0008-8846(03)00092-9",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2003,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0008-8846(99)00271-9": {
+      "doi": "10.1016/S0008-8846(99)00271-9",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2000,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/S0029-5493(01)00484-8": {
+      "doi": "10.1016/S0029-5493(01)00484-8",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2002,
+      "journal": "Nuclear Engineering and Design",
+      "affiliations": []
+    },
+    "10.1016/S0040-6031(03)00286-7": {
+      "doi": "10.1016/S0040-6031(03)00286-7",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2003,
+      "journal": "Thermochimica Acta",
+      "affiliations": []
+    },
+    "10.1016/S0167-577X(02)01136-9": {
+      "doi": "10.1016/S0167-577X(02)01136-9",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2003,
+      "journal": "Materials Letters",
+      "affiliations": []
+    },
+    "10.1016/S0958-9465(00)00095-0": {
+      "doi": "10.1016/S0958-9465(00)00095-0",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2001,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/S0958-9465(01)00073-7": {
+      "doi": "10.1016/S0958-9465(01)00073-7",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2002,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/S0958-9465(01)00089-0": {
+      "doi": "10.1016/S0958-9465(01)00089-0",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2002,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/S0958-9465(02)00058-6": {
+      "doi": "10.1016/S0958-9465(02)00058-6",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2003,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/S0958-9465(02)00120-8": {
+      "doi": "10.1016/S0958-9465(02)00120-8",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2004,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.advengsoft.2008.05.005": {
+      "doi": "10.1016/j.advengsoft.2008.05.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2009,
+      "journal": "Advances in Engineering Software",
+      "affiliations": []
+    },
+    "10.1016/j.advengsoft.2009.01.005": {
+      "doi": "10.1016/j.advengsoft.2009.01.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2009,
+      "journal": "Advances in Engineering Software",
+      "affiliations": []
+    },
+    "10.1016/j.apples.2023.100134": {
+      "doi": "10.1016/j.apples.2023.100134",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Egypt",
+      "region": "MENA",
+      "year": 2023,
+      "journal": "Applications in Engineering Science",
+      "affiliations": []
+    },
+    "10.1016/j.buildenv.2005.08.027": {
+      "doi": "10.1016/j.buildenv.2005.08.027",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2007,
+      "journal": "Building and Environment",
+      "affiliations": []
+    },
+    "10.1016/j.buildenv.2006.06.010": {
+      "doi": "10.1016/j.buildenv.2006.06.010",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2007,
+      "journal": "Building and Environment",
+      "affiliations": []
+    },
+    "10.1016/j.buildenv.2007.02.002": {
+      "doi": "10.1016/j.buildenv.2007.02.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2008,
+      "journal": "Building and Environment",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2003.09.002": {
+      "doi": "10.1016/j.cemconcomp.2003.09.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Mexico",
+      "region": "North_America",
+      "year": 2004,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2006.10.003": {
+      "doi": "10.1016/j.cemconcomp.2006.10.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2007,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2007.01.001": {
+      "doi": "10.1016/j.cemconcomp.2007.01.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2007,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2007.09.006": {
+      "doi": "10.1016/j.cemconcomp.2007.09.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2008,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2008.02.005": {
+      "doi": "10.1016/j.cemconcomp.2008.02.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2008,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2008.11.001": {
+      "doi": "10.1016/j.cemconcomp.2008.11.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2009,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2008.12.003": {
+      "doi": "10.1016/j.cemconcomp.2008.12.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2009,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2010.01.001": {
+      "doi": "10.1016/j.cemconcomp.2010.01.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Taiwan",
+      "region": "East_Asia",
+      "year": 2010,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2010.01.006": {
+      "doi": "10.1016/j.cemconcomp.2010.01.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2010,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2010.04.002": {
+      "doi": "10.1016/j.cemconcomp.2010.04.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2010,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2010.09.020": {
+      "doi": "10.1016/j.cemconcomp.2010.09.020",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Mexico",
+      "region": "North_America",
+      "year": 2011,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2011.03.004": {
+      "doi": "10.1016/j.cemconcomp.2011.03.004",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2011.07.005": {
+      "doi": "10.1016/j.cemconcomp.2011.07.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2011.11.017": {
+      "doi": "10.1016/j.cemconcomp.2011.11.017",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2012,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2012.02.011": {
+      "doi": "10.1016/j.cemconcomp.2012.02.011",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Algeria",
+      "region": "MENA",
+      "year": 2012,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2012.02.013": {
+      "doi": "10.1016/j.cemconcomp.2012.02.013",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2012,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2012.04.009": {
+      "doi": "10.1016/j.cemconcomp.2012.04.009",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2012,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2013.07.003": {
+      "doi": "10.1016/j.cemconcomp.2013.07.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2013.10.012": {
+      "doi": "10.1016/j.cemconcomp.2013.10.012",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2014,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2013.11.003": {
+      "doi": "10.1016/j.cemconcomp.2013.11.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Africa",
+      "region": "Oceania_Other",
+      "year": 2014,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2014.02.002": {
+      "doi": "10.1016/j.cemconcomp.2014.02.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2014,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2015.02.006": {
+      "doi": "10.1016/j.cemconcomp.2015.02.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2015,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2015.04.020": {
+      "doi": "10.1016/j.cemconcomp.2015.04.020",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Switzerland",
+      "region": "Europe",
+      "year": 2015,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2016.02.004": {
+      "doi": "10.1016/j.cemconcomp.2016.02.004",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2016,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2019.03.019": {
+      "doi": "10.1016/j.cemconcomp.2019.03.019",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2019,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2019.05.012": {
+      "doi": "10.1016/j.cemconcomp.2019.05.012",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Czechia",
+      "region": "Europe",
+      "year": 2019,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconcomp.2021.104329": {
+      "doi": "10.1016/j.cemconcomp.2021.104329",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "Cement and Concrete Composites",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2003.09.002": {
+      "doi": "10.1016/j.cemconres.2003.09.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2004,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2003.12.022": {
+      "doi": "10.1016/j.cemconres.2003.12.022",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2004,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2004.04.017": {
+      "doi": "10.1016/j.cemconres.2004.04.017",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2004,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2004.05.051": {
+      "doi": "10.1016/j.cemconres.2004.05.051",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2005,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2004.07.037": {
+      "doi": "10.1016/j.cemconres.2004.07.037",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2005,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2004.09.031": {
+      "doi": "10.1016/j.cemconres.2004.09.031",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2005,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2005.06.002": {
+      "doi": "10.1016/j.cemconres.2005.06.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Netherlands",
+      "region": "Europe",
+      "year": 2005,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2006.01.005": {
+      "doi": "10.1016/j.cemconres.2006.01.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2006,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2006.10.005": {
+      "doi": "10.1016/j.cemconres.2006.10.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2006,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2008.12.006": {
+      "doi": "10.1016/j.cemconres.2008.12.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2009,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2012.01.001": {
+      "doi": "10.1016/j.cemconres.2012.01.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Spain",
+      "region": "Europe",
+      "year": 2012,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2012.10.008": {
+      "doi": "10.1016/j.cemconres.2012.10.008",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2013.03.008": {
+      "doi": "10.1016/j.cemconres.2013.03.008",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.cemconres.2013.04.011": {
+      "doi": "10.1016/j.cemconres.2013.04.011",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Germany",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1016/j.clay.2015.06.043": {
+      "doi": "10.1016/j.clay.2015.06.043",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2015,
+      "journal": "Applied Clay Science",
+      "affiliations": []
+    },
+    "10.1016/j.clema.2022.100060": {
+      "doi": "10.1016/j.clema.2022.100060",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "Cleaner Materials",
+      "affiliations": []
+    },
+    "10.1016/j.clet.2021.100179": {
+      "doi": "10.1016/j.clet.2021.100179",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2021,
+      "journal": "Cleaner Engineering and Technology",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2005.06.051": {
+      "doi": "10.1016/j.conbuildmat.2005.06.051",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Taiwan",
+      "region": "East_Asia",
+      "year": 2007,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2005.07.001": {
+      "doi": "10.1016/j.conbuildmat.2005.07.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2006,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2005.08.009": {
+      "doi": "10.1016/j.conbuildmat.2005.08.009",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2007,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2006.03.001": {
+      "doi": "10.1016/j.conbuildmat.2006.03.001",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Taiwan",
+      "region": "East_Asia",
+      "year": 2007,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2007.03.014": {
+      "doi": "10.1016/j.conbuildmat.2007.03.014",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Saudi Arabia",
+      "region": "MENA",
+      "year": 2008,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2007.03.016": {
+      "doi": "10.1016/j.conbuildmat.2007.03.016",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Czechia",
+      "region": "Europe",
+      "year": 2008,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2007.04.005": {
+      "doi": "10.1016/j.conbuildmat.2007.04.005",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2008,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2008.02.003": {
+      "doi": "10.1016/j.conbuildmat.2008.02.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Singapore",
+      "region": "South_SE_Asia",
+      "year": 2009,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2008.09.015": {
+      "doi": "10.1016/j.conbuildmat.2008.09.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2009,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2009.01.006": {
+      "doi": "10.1016/j.conbuildmat.2009.01.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2009,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2009.06.039": {
+      "doi": "10.1016/j.conbuildmat.2009.06.039",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2009,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2009.12.012": {
+      "doi": "10.1016/j.conbuildmat.2009.12.012",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.01.007": {
+      "doi": "10.1016/j.conbuildmat.2010.01.007",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.01.017": {
+      "doi": "10.1016/j.conbuildmat.2010.01.017",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Czechia",
+      "region": "Europe",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.02.002": {
+      "doi": "10.1016/j.conbuildmat.2010.02.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.04.015": {
+      "doi": "10.1016/j.conbuildmat.2010.04.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.04.049": {
+      "doi": "10.1016/j.conbuildmat.2010.04.049",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2010,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.06.037": {
+      "doi": "10.1016/j.conbuildmat.2010.06.037",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Spain",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.07.015": {
+      "doi": "10.1016/j.conbuildmat.2010.07.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.09.012": {
+      "doi": "10.1016/j.conbuildmat.2010.09.012",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Czechia",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.10.009": {
+      "doi": "10.1016/j.conbuildmat.2010.10.009",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.11.016": {
+      "doi": "10.1016/j.conbuildmat.2010.11.016",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.11.077": {
+      "doi": "10.1016/j.conbuildmat.2010.11.077",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.11.108": {
+      "doi": "10.1016/j.conbuildmat.2010.11.108",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2010.12.013": {
+      "doi": "10.1016/j.conbuildmat.2010.12.013",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2011.03.014": {
+      "doi": "10.1016/j.conbuildmat.2011.03.014",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Spain",
+      "region": "Europe",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2011.04.032": {
+      "doi": "10.1016/j.conbuildmat.2011.04.032",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2011,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2011.07.049": {
+      "doi": "10.1016/j.conbuildmat.2011.07.049",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2012,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2011.08.066": {
+      "doi": "10.1016/j.conbuildmat.2011.08.066",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2012,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2011.12.025": {
+      "doi": "10.1016/j.conbuildmat.2011.12.025",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2012,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2012.04.019": {
+      "doi": "10.1016/j.conbuildmat.2012.04.019",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UA",
+      "region": "Unknown",
+      "year": 2012,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2012.07.109": {
+      "doi": "10.1016/j.conbuildmat.2012.07.109",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2012.09.027": {
+      "doi": "10.1016/j.conbuildmat.2012.09.027",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2012.09.100": {
+      "doi": "10.1016/j.conbuildmat.2012.09.100",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2012.11.094": {
+      "doi": "10.1016/j.conbuildmat.2012.11.094",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.01.002": {
+      "doi": "10.1016/j.conbuildmat.2013.01.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.01.015": {
+      "doi": "10.1016/j.conbuildmat.2013.01.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.04.016": {
+      "doi": "10.1016/j.conbuildmat.2013.04.016",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Taiwan",
+      "region": "East_Asia",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.05.006": {
+      "doi": "10.1016/j.conbuildmat.2013.05.006",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.05.010": {
+      "doi": "10.1016/j.conbuildmat.2013.05.010",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.06.015": {
+      "doi": "10.1016/j.conbuildmat.2013.06.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "New Zealand",
+      "region": "Oceania_Other",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.07.107": {
+      "doi": "10.1016/j.conbuildmat.2013.07.107",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.08.091": {
+      "doi": "10.1016/j.conbuildmat.2013.08.091",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2013,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.10.044": {
+      "doi": "10.1016/j.conbuildmat.2013.10.044",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.10.075": {
+      "doi": "10.1016/j.conbuildmat.2013.10.075",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.11.076": {
+      "doi": "10.1016/j.conbuildmat.2013.11.076",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.12.012": {
+      "doi": "10.1016/j.conbuildmat.2013.12.012",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "OM",
+      "region": "Unknown",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2013.12.066": {
+      "doi": "10.1016/j.conbuildmat.2013.12.066",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Germany",
+      "region": "Europe",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2014.01.066": {
+      "doi": "10.1016/j.conbuildmat.2014.01.066",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2014.08.047": {
+      "doi": "10.1016/j.conbuildmat.2014.08.047",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2014,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.02.023": {
+      "doi": "10.1016/j.conbuildmat.2015.02.023",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Greece",
+      "region": "Europe",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.02.050": {
+      "doi": "10.1016/j.conbuildmat.2015.02.050",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.03.061": {
+      "doi": "10.1016/j.conbuildmat.2015.03.061",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "France",
+      "region": "Europe",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.03.082": {
+      "doi": "10.1016/j.conbuildmat.2015.03.082",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.03.110": {
+      "doi": "10.1016/j.conbuildmat.2015.03.110",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Portugal",
+      "region": "Europe",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2015.04.015": {
+      "doi": "10.1016/j.conbuildmat.2015.04.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2015,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.02.019": {
+      "doi": "10.1016/j.conbuildmat.2016.02.019",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.02.072": {
+      "doi": "10.1016/j.conbuildmat.2016.02.072",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.02.116": {
+      "doi": "10.1016/j.conbuildmat.2016.02.116",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.03.071": {
+      "doi": "10.1016/j.conbuildmat.2016.03.071",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "KZ",
+      "region": "Unknown",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.03.187": {
+      "doi": "10.1016/j.conbuildmat.2016.03.187",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.04.004": {
+      "doi": "10.1016/j.conbuildmat.2016.04.004",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.05.017": {
+      "doi": "10.1016/j.conbuildmat.2016.05.017",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.05.087": {
+      "doi": "10.1016/j.conbuildmat.2016.05.087",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.06.054": {
+      "doi": "10.1016/j.conbuildmat.2016.06.054",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.06.145": {
+      "doi": "10.1016/j.conbuildmat.2016.06.145",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.07.025": {
+      "doi": "10.1016/j.conbuildmat.2016.07.025",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.09.117": {
+      "doi": "10.1016/j.conbuildmat.2016.09.117",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.10.115": {
+      "doi": "10.1016/j.conbuildmat.2016.10.115",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UAE",
+      "region": "MENA",
+      "year": 2016,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2016.12.042": {
+      "doi": "10.1016/j.conbuildmat.2016.12.042",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "IL",
+      "region": "Unknown",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.03.021": {
+      "doi": "10.1016/j.conbuildmat.2017.03.021",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.04.063": {
+      "doi": "10.1016/j.conbuildmat.2017.04.063",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.07.020": {
+      "doi": "10.1016/j.conbuildmat.2017.07.020",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.08.072": {
+      "doi": "10.1016/j.conbuildmat.2017.08.072",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Thailand",
+      "region": "South_SE_Asia",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.08.183": {
+      "doi": "10.1016/j.conbuildmat.2017.08.183",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2017,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.11.043": {
+      "doi": "10.1016/j.conbuildmat.2017.11.043",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2017.12.083": {
+      "doi": "10.1016/j.conbuildmat.2017.12.083",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.01.138": {
+      "doi": "10.1016/j.conbuildmat.2018.01.138",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "OM",
+      "region": "Unknown",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.04.206": {
+      "doi": "10.1016/j.conbuildmat.2018.04.206",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Portugal",
+      "region": "Europe",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.05.054": {
+      "doi": "10.1016/j.conbuildmat.2018.05.054",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.06.096": {
+      "doi": "10.1016/j.conbuildmat.2018.06.096",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.08.056": {
+      "doi": "10.1016/j.conbuildmat.2018.08.056",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2018,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2018.12.179": {
+      "doi": "10.1016/j.conbuildmat.2018.12.179",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2019,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2019.01.075": {
+      "doi": "10.1016/j.conbuildmat.2019.01.075",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2019,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2019.07.254": {
+      "doi": "10.1016/j.conbuildmat.2019.07.254",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2019,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2019.116858": {
+      "doi": "10.1016/j.conbuildmat.2019.116858",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2019,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.118781": {
+      "doi": "10.1016/j.conbuildmat.2020.118781",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Egypt",
+      "region": "MENA",
+      "year": 2020,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.119031": {
+      "doi": "10.1016/j.conbuildmat.2020.119031",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.120157": {
+      "doi": "10.1016/j.conbuildmat.2020.120157",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2020,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.121077": {
+      "doi": "10.1016/j.conbuildmat.2020.121077",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "CV",
+      "region": "Unknown",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.121282": {
+      "doi": "10.1016/j.conbuildmat.2020.121282",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.121553": {
+      "doi": "10.1016/j.conbuildmat.2020.121553",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2020.121858": {
+      "doi": "10.1016/j.conbuildmat.2020.121858",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Japan",
+      "region": "East_Asia",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2021.125045": {
+      "doi": "10.1016/j.conbuildmat.2021.125045",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2021.125060": {
+      "doi": "10.1016/j.conbuildmat.2021.125060",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Portugal",
+      "region": "Europe",
+      "year": 2021,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2021.125664": {
+      "doi": "10.1016/j.conbuildmat.2021.125664",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2021.125720": {
+      "doi": "10.1016/j.conbuildmat.2021.125720",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2022.126694": {
+      "doi": "10.1016/j.conbuildmat.2022.126694",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2022.126949": {
+      "doi": "10.1016/j.conbuildmat.2022.126949",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2022.127165": {
+      "doi": "10.1016/j.conbuildmat.2022.127165",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2022.128330": {
+      "doi": "10.1016/j.conbuildmat.2022.128330",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2022,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2023.131838": {
+      "doi": "10.1016/j.conbuildmat.2023.131838",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2023.133997": {
+      "doi": "10.1016/j.conbuildmat.2023.133997",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2023.134010": {
+      "doi": "10.1016/j.conbuildmat.2023.134010",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Canada",
+      "region": "North_America",
+      "year": 2023,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2024.135731": {
+      "doi": "10.1016/j.conbuildmat.2024.135731",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2024,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2024.137043": {
+      "doi": "10.1016/j.conbuildmat.2024.137043",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2024,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.conbuildmat.2024.139470": {
+      "doi": "10.1016/j.conbuildmat.2024.139470",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2025,
+      "journal": "Construction and Building Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2021.e00568": {
+      "doi": "10.1016/j.cscm.2021.e00568",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "NG",
+      "region": "Unknown",
+      "year": 2021,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2022.e00958": {
+      "doi": "10.1016/j.cscm.2022.e00958",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2022,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2022.e01354": {
+      "doi": "10.1016/j.cscm.2022.e01354",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Egypt",
+      "region": "MENA",
+      "year": 2022,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2022.e01404": {
+      "doi": "10.1016/j.cscm.2022.e01404",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2023.e01916": {
+      "doi": "10.1016/j.cscm.2023.e01916",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Czechia",
+      "region": "Europe",
+      "year": 2023,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2023.e02832": {
+      "doi": "10.1016/j.cscm.2023.e02832",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2024,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.cscm.2024.e03868": {
+      "doi": "10.1016/j.cscm.2024.e03868",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Pakistan",
+      "region": "South_SE_Asia",
+      "year": 2024,
+      "journal": "Case Studies in Construction Materials",
+      "affiliations": []
+    },
+    "10.1016/j.enbuild.2017.12.011": {
+      "doi": "10.1016/j.enbuild.2017.12.011",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2018,
+      "journal": "Energy and Buildings",
+      "affiliations": []
+    },
+    "10.1016/j.engfracmech.2021.108094": {
+      "doi": "10.1016/j.engfracmech.2021.108094",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2021,
+      "journal": "Engineering Fracture Mechanics",
+      "affiliations": []
+    },
+    "10.1016/j.fuel.2009.10.003": {
+      "doi": "10.1016/j.fuel.2009.10.003",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Thailand",
+      "region": "South_SE_Asia",
+      "year": 2010,
+      "journal": "Fuel",
+      "affiliations": []
+    },
+    "10.1016/j.istruc.2023.04.009": {
+      "doi": "10.1016/j.istruc.2023.04.009",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Pakistan",
+      "region": "South_SE_Asia",
+      "year": 2023,
+      "journal": "Structures",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2015.06.022": {
+      "doi": "10.1016/j.jclepro.2015.06.022",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2016,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2015.08.070": {
+      "doi": "10.1016/j.jclepro.2015.08.070",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2016,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2017.04.103": {
+      "doi": "10.1016/j.jclepro.2017.04.103",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Hungary",
+      "region": "Europe",
+      "year": 2017,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2017.06.087": {
+      "doi": "10.1016/j.jclepro.2017.06.087",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2017,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2017.10.065": {
+      "doi": "10.1016/j.jclepro.2017.10.065",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2018,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2018.08.254": {
+      "doi": "10.1016/j.jclepro.2018.08.254",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2018,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2019.01.335": {
+      "doi": "10.1016/j.jclepro.2019.01.335",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2019,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2020.122675": {
+      "doi": "10.1016/j.jclepro.2020.122675",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2021.130315": {
+      "doi": "10.1016/j.jclepro.2021.130315",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Pakistan",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jclepro.2022.130847": {
+      "doi": "10.1016/j.jclepro.2022.130847",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "Journal of Cleaner Production",
+      "affiliations": []
+    },
+    "10.1016/j.jenvrad.2016.06.021": {
+      "doi": "10.1016/j.jenvrad.2016.06.021",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Serbia",
+      "region": "Europe",
+      "year": 2017,
+      "journal": "Journal of Environmental Radioactivity",
+      "affiliations": []
+    },
+    "10.1016/j.jmrt.2023.02.170": {
+      "doi": "10.1016/j.jmrt.2023.02.170",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Journal of Materials Research and Technology",
+      "affiliations": []
+    },
+    "10.1016/j.jobe.2020.101394": {
+      "doi": "10.1016/j.jobe.2020.101394",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Journal of Building Engineering",
+      "affiliations": []
+    },
+    "10.1016/j.jobe.2020.101786": {
+      "doi": "10.1016/j.jobe.2020.101786",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Vietnam",
+      "region": "South_SE_Asia",
+      "year": 2020,
+      "journal": "Journal of Building Engineering",
+      "affiliations": []
+    },
+    "10.1016/j.jobe.2021.102758": {
+      "doi": "10.1016/j.jobe.2021.102758",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2021,
+      "journal": "Journal of Building Engineering",
+      "affiliations": []
+    },
+    "10.1016/j.jobe.2024.108737": {
+      "doi": "10.1016/j.jobe.2024.108737",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2024,
+      "journal": "Journal of Building Engineering",
+      "affiliations": []
+    },
+    "10.1016/j.matchemphys.2017.05.011": {
+      "doi": "10.1016/j.matchemphys.2017.05.011",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2017,
+      "journal": "Materials Chemistry and Physics",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2010.08.043": {
+      "doi": "10.1016/j.matdes.2010.08.043",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2011,
+      "journal": "Materials &amp; Design (1980-2015)",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2012.06.049": {
+      "doi": "10.1016/j.matdes.2012.06.049",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2013,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2012.11.015": {
+      "doi": "10.1016/j.matdes.2012.11.015",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2013,
+      "journal": "Materials &amp; Design (1980-2015)",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2012.11.027": {
+      "doi": "10.1016/j.matdes.2012.11.027",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2013,
+      "journal": "Materials &amp; Design (1980-2015)",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2013.01.078": {
+      "doi": "10.1016/j.matdes.2013.01.078",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2013,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2014.03.053": {
+      "doi": "10.1016/j.matdes.2014.03.053",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2014,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2014.07.042": {
+      "doi": "10.1016/j.matdes.2014.07.042",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Thailand",
+      "region": "South_SE_Asia",
+      "year": 2014,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2014.08.022": {
+      "doi": "10.1016/j.matdes.2014.08.022",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Spain",
+      "region": "Europe",
+      "year": 2014,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matdes.2015.07.079": {
+      "doi": "10.1016/j.matdes.2015.07.079",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Italy",
+      "region": "Europe",
+      "year": 2015,
+      "journal": "Materials &amp; Design",
+      "affiliations": []
+    },
+    "10.1016/j.matlet.2003.10.007": {
+      "doi": "10.1016/j.matlet.2003.10.007",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Turkey",
+      "region": "MENA",
+      "year": 2004,
+      "journal": "Materials Letters",
+      "affiliations": []
+    },
+    "10.1016/j.measurement.2020.108951": {
+      "doi": "10.1016/j.measurement.2020.108951",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2021,
+      "journal": "Measurement",
+      "affiliations": []
+    },
+    "10.1016/j.powtec.2014.04.027": {
+      "doi": "10.1016/j.powtec.2014.04.027",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2014,
+      "journal": "Powder Technology",
+      "affiliations": []
+    },
+    "10.1016/j.powtec.2021.04.029": {
+      "doi": "10.1016/j.powtec.2021.04.029",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2021,
+      "journal": "Powder Technology",
+      "affiliations": []
+    },
+    "10.1016/j.renene.2015.05.002": {
+      "doi": "10.1016/j.renene.2015.05.002",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2015,
+      "journal": "Renewable Energy",
+      "affiliations": []
+    },
+    "10.1016/j.wear.2021.203791": {
+      "doi": "10.1016/j.wear.2021.203791",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2021,
+      "journal": "Wear",
+      "affiliations": []
+    },
+    "10.1016/s0008-8846(03)00149-2": {
+      "doi": "10.1016/s0008-8846(03)00149-2",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "Singapore",
+      "region": "South_SE_Asia",
+      "year": 2003,
+      "journal": "Cement and Concrete Research",
+      "affiliations": []
+    },
+    "10.1080/10298436.2021.2013481": {
+      "doi": "10.1080/10298436.2021.2013481",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2023,
+      "journal": "International Journal of Pavement Engineering",
+      "affiliations": [
+        "Department of Fundamental Chemistry, Federal University of Pernambuco, Recife, Brazil",
+        "National Institute of Union Technology and Coating of Materials, Federal University of Pernambuco, Recife, Brazil",
+        "Department of Civil Engineering, Federal University of Pernambuco, Recife, Brazil"
+      ]
+    },
+    "10.1080/14680629.2015.1026381": {
+      "doi": "10.1080/14680629.2015.1026381",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2015,
+      "journal": "Road Materials and Pavement Design",
+      "affiliations": []
+    },
+    "10.1080/19648189.2019.1663268": {
+      "doi": "10.1080/19648189.2019.1663268",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2022,
+      "journal": "European Journal of Environmental and Civil Engineering",
+      "affiliations": [
+        "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Serdang, Malaysia",
+        "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Serdang, Malaysia",
+        "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Serdang, Malaysia"
+      ]
+    },
+    "10.1080/19648189.2023.2279563": {
+      "doi": "10.1080/19648189.2023.2279563",
+      "status": "ok",
+      "source": "crossref",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2024,
+      "journal": "European Journal of Environmental and Civil Engineering",
+      "affiliations": [
+        "School of Engineering, Cardiff University, Cardiff, UK",
+        "Civil Engineering Department, College of Engineering, Najran University, Najran, Saudi Arabia",
+        "School of Engineering, Cardiff University, Cardiff, UK"
+      ]
+    },
+    "10.1080/21650373.2015.1024297": {
+      "doi": "10.1080/21650373.2015.1024297",
+      "status": "ok",
+      "source": "openalex_fallback",
+      "country": "UK",
+      "region": "Europe",
+      "year": 2016,
+      "journal": "Journal of Sustainable Cement-Based Materials",
+      "affiliations": []
+    },
+    "10.1080/21650373.2021.2015006": {
+      "doi": "10.1080/21650373.2021.2015006",
+      "status": "ok",
+      "source": "crossref",
+      "country": "South Korea",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Journal of Sustainable Cement-Based Materials",
+      "affiliations": [
+        "Department of Architectural Engineering, Kangwon National University, Chuncheon-si, Republic of Korea",
+        "Department of Integrated Energy and Infra System, Kangwon National University, Chuncheon-si, Republic of Korea"
+      ]
+    },
+    "10.1080/23311916.2024.2374947": {
+      "doi": "10.1080/23311916.2024.2374947",
+      "status": "ok",
+      "source": "crossref",
+      "country": "UAE",
+      "region": "MENA",
+      "year": 2024,
+      "journal": "Cogent Engineering",
+      "affiliations": [
+        "Department of Civil and Infrastructure Engineering, American University of Ras Al Khaimah, Ras Al Khaimah, United Arab Emirates",
+        "Department of Mechanical and Industrial Engineering, American University of Ras Al Khaimah, Ras Al Khaimah, United Arab Emirates"
+      ]
+    },
+    "10.1080/23789689.2022.2033938": {
+      "doi": "10.1080/23789689.2022.2033938",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Australia",
+      "region": "Oceania_Other",
+      "year": 2022,
+      "journal": "Sustainable and Resilient Infrastructure",
+      "affiliations": [
+        "Department of Civil and Infrastructure Engineering, Rmit University, Melbourne, Australia",
+        "Department of Civil and Infrastructure Engineering, Rmit University, Melbourne, Australia",
+        "Department of Civil and Infrastructure Engineering, Rmit University, Melbourne, Australia"
+      ]
+    },
+    "10.1080/24705314.2020.1765269": {
+      "doi": "10.1080/24705314.2020.1765269",
+      "status": "ok",
+      "source": "crossref",
+      "country": "India",
+      "region": "South_SE_Asia",
+      "year": 2020,
+      "journal": "Journal of Structural Integrity and Maintenance",
+      "affiliations": [
+        "Department of Civil Engineering, National Institute of Technology, Patna, India",
+        "Department of Civil Engineering, National Institute of Technology, Patna, India"
+      ]
+    },
+    "10.3390/app10103572": {
+      "doi": "10.3390/app10103572",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Applied Sciences",
+      "affiliations": [
+        "Institute of Hydraulic Structure and Water Environment, College of Civil Engineering and Architecture, Zhejiang University, Hangzhou 310058, China",
+        "Institute of Hydraulic Structure and Water Environment, College of Civil Engineering and Architecture, Zhejiang University, Hangzhou 310058, China"
+      ]
+    },
+    "10.3390/app11114851": {
+      "doi": "10.3390/app11114851",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Belgium",
+      "region": "Europe",
+      "year": 2021,
+      "journal": "Applied Sciences",
+      "affiliations": [
+        "Magnel-Vandepitte Laboratory, Department of Structural Engineering and Building Materials, Ghent University, 9000 Ghent, Belgium",
+        "Magnel-Vandepitte Laboratory, Department of Structural Engineering and Building Materials, Ghent University, 9000 Ghent, Belgium",
+        "Magnel-Vandepitte Laboratory, Department of Structural Engineering and Building Materials, Ghent University, 9000 Ghent, Belgium"
+      ]
+    },
+    "10.3390/app12042211": {
+      "doi": "10.3390/app12042211",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2022,
+      "journal": "Applied Sciences",
+      "affiliations": [
+        "School of Civil Engineering, Beijing Jiaotong University, Haidian District, Beijing 100044, China",
+        "School of Civil Engineering, Beijing Jiaotong University, Haidian District, Beijing 100044, China",
+        "School of Civil Engineering, Beijing Jiaotong University, Haidian District, Beijing 100044, China"
+      ]
+    },
+    "10.3390/app9061039": {
+      "doi": "10.3390/app9061039",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2019,
+      "journal": "Applied Sciences",
+      "affiliations": [
+        "Institute of Hydraulic Structure and Water Environment, College of Civil Engineering and Architecture, Zhejiang University, Hangzhou 310058, China",
+        "Institute of Hydraulic Structure and Water Environment, College of Civil Engineering and Architecture, Zhejiang University, Hangzhou 310058, China"
+      ]
+    },
+    "10.3390/app9112266": {
+      "doi": "10.3390/app9112266",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Taiwan",
+      "region": "East_Asia",
+      "year": 2019,
+      "journal": "Applied Sciences",
+      "affiliations": [
+        "Department of Civil Engineering, Chienkuo Technology University, No.1, Chiehshou North Road, Chunghau City 500, Taiwan",
+        "Department of Civil Engineering, National Taipei University of Technology, No.1, Sec. 3, Zhongxiao E. Rd., Da\u2019an Dist., Taipei City 10668, Taiwan",
+        "Department of Construction Engineering, Chaoyang University of Technology, 168, Jifeng E. Rd., Wufeng District, Taichung 41349, Taiwan"
+      ]
+    },
+    "10.3390/buildings11020044": {
+      "doi": "10.3390/buildings11020044",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2021,
+      "journal": "Buildings",
+      "affiliations": [
+        "Departamento de Engenharia Civil, Universidade Cat\u00f3lica de Pernambuco, Recife PE 50050-900, Brazil",
+        "CONSTRUCT-LFC, Department of Civil Engineering, Faculty of Engineering, University of Porto, 4200-465 Porto, Portugal",
+        "Departamento de Engenharia Civil, Universidade Cat\u00f3lica de Pernambuco, Recife PE 50050-900, Brazil"
+      ]
+    },
+    "10.3390/buildings14092762": {
+      "doi": "10.3390/buildings14092762",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Brazil",
+      "region": "Oceania_Other",
+      "year": 2024,
+      "journal": "Buildings",
+      "affiliations": [
+        "Research Group in Sustainable Materials and Technologies (MATS), School of Civil Engineering, Architecture and Urban Design, University of Campinas/UNICAMP, Campinas 13083-889, Brazil",
+        "Research Group in Sustainable Materials and Technologies (MATS), School of Civil Engineering, Architecture and Urban Design, University of Campinas/UNICAMP, Campinas 13083-889, Brazil",
+        "Research Group in Sustainable Materials and Technologies (MATS), School of Civil Engineering, Architecture and Urban Design, University of Campinas/UNICAMP, Campinas 13083-889, Brazil"
+      ]
+    },
+    "10.3390/buildings8110153": {
+      "doi": "10.3390/buildings8110153",
+      "status": "ok",
+      "source": "crossref",
+      "country": "UAE",
+      "region": "MENA",
+      "year": 2018,
+      "journal": "Buildings",
+      "affiliations": [
+        "Department of Civil Engineering, Abu Dhabi University, Abu Dhabi 59911, UAE"
+      ]
+    },
+    "10.3390/cryst10100892": {
+      "doi": "10.3390/cryst10100892",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Crystals",
+      "affiliations": [
+        "School of Materials Science and Engineering, Shenyang Jianzhu University, Shenyang 110168, China",
+        "School of Materials Science and Engineering, Shenyang Jianzhu University, Shenyang 110168, China",
+        "School of Civil Engineering, Shenyang Jianzhu University, Shenyang 110168, China"
+      ]
+    },
+    "10.3390/en12112187": {
+      "doi": "10.3390/en12112187",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2019,
+      "journal": "Energies",
+      "affiliations": [
+        "College of Civil and Hydraulic Engineering, Ningxia University, Yinchuan 750021, China",
+        "Ningxia Research Center of Technology on Water-saving Irrigation and Water Resources Regulation, Yinchuan 750021, China",
+        "Engineering Research Center for Efficient Utilization of water Resources in Modern Agriculture in Arid Regions, Yinchuan 750021, China"
+      ]
+    },
+    "10.3390/infrastructures3030017": {
+      "doi": "10.3390/infrastructures3030017",
+      "status": "ok",
+      "source": "crossref",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2018,
+      "journal": "Infrastructures",
+      "affiliations": [
+        "College of Engineering, The University of Georgia, Athens, GA 30602, USA",
+        "College of Engineering, The University of Georgia, Athens, GA 30602, USA",
+        "College of Engineering, The University of Georgia, Athens, GA 30602, USA"
+      ]
+    },
+    "10.3390/ma13071646": {
+      "doi": "10.3390/ma13071646",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2020,
+      "journal": "Materials",
+      "affiliations": [
+        "Department of Civil Engineering, Foshan University, Foshan 528000, China",
+        "Department of Civil Engineering, Foshan University, Foshan 528000, China",
+        "Faculty of Civil Engineering, Vilnius Gediminas Technical University, LT-10223 Vilnius, Lithuania"
+      ]
+    },
+    "10.3390/ma13163583": {
+      "doi": "10.3390/ma13163583",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Portugal",
+      "region": "Europe",
+      "year": 2020,
+      "journal": "Materials",
+      "affiliations": [
+        "Department of Civil Engineering, Faculty of Sciences and Technology, University of Cape Verde, Praia 279, Cape Verde",
+        "Department of Civil Engineering, Architecture and Georesources, CERIS &amp; Instituto Superior T\u00e9cnico, University of Lisbon, 1049-001 Lisbon, Portugal",
+        "Department of Civil Engineering, ISEC-Polytechnic Institute of Coimbra, 3030-199 Coimbra, Portugal"
+      ]
+    },
+    "10.3390/ma14040985": {
+      "doi": "10.3390/ma14040985",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Iraq",
+      "region": "MENA",
+      "year": 2021,
+      "journal": "Materials",
+      "affiliations": [
+        "Department of Highway and Bridge Engineering, Technical Engineering College, Erbil Polytechnic University, Erbil 44001, Iraq",
+        "Department of Highway and Bridge Engineering, Technical Engineering College, Erbil Polytechnic University, Erbil 44001, Iraq",
+        "Scientific Research and Development Center, Nawroz University, Duhok 42001, Iraq"
+      ]
+    },
+    "10.3390/ma14174934": {
+      "doi": "10.3390/ma14174934",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Pakistan",
+      "region": "South_SE_Asia",
+      "year": 2021,
+      "journal": "Materials",
+      "affiliations": [
+        "Department of Civil Engineering, Abbottabad Campus, COMSATS University Islamabad, Abbottabad 22060, Pakistan",
+        "Faculty of Civil Engineering, Cracow University of Technology, 24 Warszawska Str., 31-155 Cracow, Poland",
+        "Department of Materials Engineering and Construction Processes, Wroclaw University of Science and Technology, Wybrze\u017ce Wyspia\u0144skiego 27, 50-370 Wroclaw, Poland"
+      ]
+    },
+    "10.3390/ma15155336": {
+      "doi": "10.3390/ma15155336",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Iran",
+      "region": "MENA",
+      "year": 2022,
+      "journal": "Materials",
+      "affiliations": [
+        "Department of Civil Engineering, Kermanshah Branch, Islamic Azad University, Kermanshah 6718997551, Iran",
+        "Department of Civil Engineering, Kermanshah Branch, Islamic Azad University, Kermanshah 6718997551, Iran",
+        "Department of Civil Engineering, Kermanshah Branch, Islamic Azad University, Kermanshah 6718997551, Iran"
+      ]
+    },
+    "10.3390/ma16041337": {
+      "doi": "10.3390/ma16041337",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Materials",
+      "affiliations": [
+        "College of Civil Engineering and Architecture, Zhejiang University of Technology, Hangzhou 310023, China",
+        "College of Civil Engineering and Architecture, Zhejiang University of Technology, Hangzhou 310023, China",
+        "College of Civil Engineering and Architecture, Zhejiang University of Technology, Hangzhou 310023, China"
+      ]
+    },
+    "10.3390/ma16165711": {
+      "doi": "10.3390/ma16165711",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Materials",
+      "affiliations": [
+        "Architectural Engineering College of Chongqing City Vocational College, Chongqing 400044, China",
+        "School of Civil Engineering, Chang\u2019an University, Xi\u2019an 710054, China"
+      ]
+    },
+    "10.3390/min11070753": {
+      "doi": "10.3390/min11070753",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Poland",
+      "region": "Europe",
+      "year": 2021,
+      "journal": "Minerals",
+      "affiliations": [
+        "Faculty of Civil Engineering, Cracow University of Technology, 24 Warszawska St., 31-155 Cracow, Poland",
+        "Department of Building Materials Technology, Faculty of Material Science and Ceramics, AGH University of Science and Technology, Al. Mickiewicza 30, 30-059 Krak\u00f3w, Poland",
+        "Faculty of Civil Engineering, Cracow University of Technology, 24 Warszawska St., 31-155 Cracow, Poland"
+      ]
+    },
+    "10.3390/s23073627": {
+      "doi": "10.3390/s23073627",
+      "status": "ok",
+      "source": "crossref",
+      "country": "China",
+      "region": "East_Asia",
+      "year": 2023,
+      "journal": "Sensors",
+      "affiliations": [
+        "School of Architecture and Civil Engineering, Xi\u2019an University of Science and Technology, Xi\u2019an 710054, China",
+        "School of Architecture and Civil Engineering, Xi\u2019an University of Science and Technology, Xi\u2019an 710054, China",
+        "School of Architecture and Civil Engineering, Xi\u2019an University of Science and Technology, Xi\u2019an 710054, China"
+      ]
+    },
+    "10.3390/su10020550": {
+      "doi": "10.3390/su10020550",
+      "status": "ok",
+      "source": "crossref",
+      "country": "USA",
+      "region": "North_America",
+      "year": 2018,
+      "journal": "Sustainability",
+      "affiliations": [
+        "Department of Engineering Technology, Texas State University, 601 University Drive, San Marcos, TX 78666, USA",
+        "Department of Engineering Technology, Texas State University, 601 University Drive, San Marcos, TX 78666, USA",
+        "Department of Architectural Engineering, University of Seoul, 163, Seoulsiripdae-ro, Dongdaemun-gu, Seoul 02504, Korea"
+      ]
+    },
+    "10.3390/su11247194": {
+      "doi": "10.3390/su11247194",
+      "status": "ok",
+      "source": "crossref",
+      "country": "Malaysia",
+      "region": "South_SE_Asia",
+      "year": 2019,
+      "journal": "Sustainability",
+      "affiliations": [
+        "Department of Civil Engineering, Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+        "Department of Civil Engineering, Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+        "Department of Civil Engineering, Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia"
+      ]
+    }
+  }
+}

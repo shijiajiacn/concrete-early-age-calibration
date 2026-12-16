@@ -1,0 +1,480 @@
+{
+  "audit_v11.json": {
+    "status": "regenerated",
+    "n_keys": 67,
+    "n_numeric": 43,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  },
+  "audit_v11_1.json": {
+    "status": "regenerated",
+    "n_keys": 69,
+    "n_numeric": 38,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/timestamp_utc"
+    ]
+  },
+  "cahm_g_outer_folds_summary.json": {
+    "status": "regenerated",
+    "n_keys": 114,
+    "n_numeric": 109,
+    "max_abs_diff_incl_runtime": 28.92000000000001,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "data_audit.json": {
+    "status": "input manifest (frozen)",
+    "n_keys": 313,
+    "n_numeric": 257,
+    "max_abs_diff_incl_runtime": 0,
+    "max_abs_diff": 0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  },
+  "e0_repro_fix.json": {
+    "status": "regenerated",
+    "n_keys": 183,
+    "n_numeric": 161,
+    "max_abs_diff_incl_runtime": 11.060000000000002,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e1_crossage_structure.json": {
+    "status": "regenerated",
+    "n_keys": 634,
+    "n_numeric": 584,
+    "max_abs_diff_incl_runtime": 4.359999999999985,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e2_main_benchmark.json": {
+    "status": "regenerated",
+    "n_keys": 5544,
+    "n_numeric": 5517,
+    "max_abs_diff_incl_runtime": 1.2000000000000455,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      7,
+      7
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/study_equal_MSE",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/study_equal_RMSE",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/rel_reduction_vs_B0_pct",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/median_study_rel_reduction_pct",
+        "/distinct_mix_full_20x20/1d_k5/paired_diffs_CAHM_minus/B4/delta_MSE",
+        "/distinct_mix_full_20x20/1d_k5/paired_diffs_CAHM_minus/B4/rel_delta_pct",
+        "/distinct_mix_full_20x20/1d_k5/record_weighted_MSE/B4"
+      ],
+      [
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/study_equal_MSE",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/study_equal_RMSE",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/rel_reduction_vs_B0_pct",
+        "/distinct_mix_full_20x20/1d_k5/methods/B4/median_study_rel_reduction_pct",
+        "/distinct_mix_full_20x20/1d_k5/paired_diffs_CAHM_minus/B4/delta_MSE",
+        "/distinct_mix_full_20x20/1d_k5/paired_diffs_CAHM_minus/B4/rel_delta_pct",
+        "/distinct_mix_full_20x20/1d_k5/record_weighted_MSE/B4"
+      ]
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e3_joint_design.json": {
+    "status": "regenerated",
+    "n_keys": 1260,
+    "n_numeric": 1257,
+    "max_abs_diff_incl_runtime": 3.25,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e4_external_validation.json": {
+    "status": "regenerated",
+    "n_keys": 4859,
+    "n_numeric": 4840,
+    "max_abs_diff_incl_runtime": 238.83000000000004,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e4b_structural_extrapolation.json": {
+    "status": "regenerated",
+    "n_keys": 966,
+    "n_numeric": 893,
+    "max_abs_diff_incl_runtime": 126.53999999999999,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e5_uncertainty.json": {
+    "status": "regenerated",
+    "n_keys": 2253,
+    "n_numeric": 2248,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/timestamp_utc"
+    ]
+  },
+  "e6_robustness.json": {
+    "status": "regenerated",
+    "n_keys": 467,
+    "n_numeric": 455,
+    "max_abs_diff_incl_runtime": 23.65000000000009,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "e7_cahmg_bootstrap.json": {
+    "status": "regenerated",
+    "n_keys": 66,
+    "n_numeric": 66,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  },
+  "e7_posthoc_diagnostics.json": {
+    "status": "regenerated",
+    "n_keys": 414,
+    "n_numeric": 399,
+    "max_abs_diff_incl_runtime": 74.43,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "external_d4_audit.json": {
+    "status": "input manifest (frozen)",
+    "n_keys": 69,
+    "n_numeric": 61,
+    "max_abs_diff_incl_runtime": 0,
+    "max_abs_diff": 0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  },
+  "outer_folds_fit_summary.json": {
+    "status": "regenerated",
+    "n_keys": 225,
+    "n_numeric": 216,
+    "max_abs_diff_incl_runtime": 7.8700000000000045,
+    "max_abs_diff": 0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "similarity_check_v11.json": {
+    "status": "regenerated",
+    "n_keys": 52,
+    "n_numeric": 20,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  },
+  "v11_1_e2_main_benchmark.json": {
+    "status": "regenerated",
+    "n_keys": 7138,
+    "n_numeric": 7117,
+    "max_abs_diff_incl_runtime": 234.6400000000001,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "v11_1_e4_external.json": {
+    "status": "regenerated",
+    "n_keys": 8622,
+    "n_numeric": 8595,
+    "max_abs_diff_incl_runtime": 199.40999999999997,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "v11_1_e4b_structural.json": {
+    "status": "regenerated",
+    "n_keys": 1374,
+    "n_numeric": 1301,
+    "max_abs_diff_incl_runtime": 322.31999999999994,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "v11_1_e5_uncertainty.json": {
+    "status": "regenerated",
+    "n_keys": 3603,
+    "n_numeric": 3597,
+    "max_abs_diff_incl_runtime": 0.0,
+    "max_abs_diff": 0.0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/timestamp_utc"
+    ]
+  },
+  "v11_1_theorem2_and_online.json": {
+    "status": "regenerated",
+    "n_keys": 1480,
+    "n_numeric": 1471,
+    "max_abs_diff_incl_runtime": 131.41999999999996,
+    "max_abs_diff": 0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": [
+      "/runtime_sec",
+      "/timestamp_utc"
+    ]
+  },
+  "verify_text_v11.json": {
+    "status": "regenerated",
+    "n_keys": 28,
+    "n_numeric": 12,
+    "max_abs_diff_incl_runtime": 0,
+    "max_abs_diff": 0,
+    "nan_count": [
+      0,
+      0
+    ],
+    "same_nan_positions": true,
+    "nan_positions_old_new": [
+      [],
+      []
+    ],
+    "other_mismatches": [],
+    "clock_mismatches": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-14T16:29:00.333197+00:00",
+  "prereg_sha256": "4ec86038557e97074f42affd0b6cee13240ab98b517f2ff10dd50e5e272edf89",
+  "holdout_sha256": "8ff7c62fe83fe1c72d48aed5bc1dbfd966a6fbdaa6a88ce8b8ccc6805cd625a1",
+  "old_intersection_7": 0,
+  "old_intersection_10": 0,
+  "n_pairs": 246,
+  "n_rows": 492,
+  "n_studies": 21
+}

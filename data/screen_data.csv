@@ -1,0 +1,81 @@
+doi,url,decision,reason
+10.17632/gz6xh68z3x.1,https://data.mendeley.com/datasets/gz6xh68z3x/1,include,15 verified paired formulations in team extraction before merging.
+10.17632/z5s98kswhj.1,https://data.mendeley.com/datasets/z5s98kswhj/1,include,6 verified paired formulations in team extraction before merging.
+10.34810/data3314,https://doi.org/10.34810/DATA3314,include,10 verified paired formulations in team extraction before merging.
+10.5281/zenodo.20403888,https://zenodo.org/records/20403888,include,13 verified paired formulations in team extraction before merging.
+10.5281/zenodo.24014199,https://zenodo.org/records/24014199,include,6 verified paired formulations in team extraction before merging.
+10.17632/m8557m359k.1,https://data.mendeley.com/datasets/m8557m359k/1,exclude,Before August 2025.
+10.17632/rb4mdzmxwf.1,https://data.mendeley.com/datasets/rb4mdzmxwf/1,exclude,Alkali-activated mortar.
+10.17632/thmbw5mpc8.1,https://data.mendeley.com/datasets/thmbw5mpc8/1,exclude,Secondary UHPC compilation. No traceable new primary cohorts with complete aggregate masses verified.
+10.17632/4tgmm5gkcw.1,https://data.mendeley.com/datasets/4tgmm5gkcw/1,exclude,Strength reported at 28 days only. Seven-day test for water retention.
+10.17632/b3y2n4skch.1,https://data.mendeley.com/datasets/b3y2n4skch/1,exclude,Five mixes.
+10.17632/hsz36fgg7b.1,https://data.mendeley.com/datasets/hsz36fgg7b/1,exclude,Three mixes.
+10.17632/w49bvg9vd7.1,https://data.mendeley.com/datasets/w49bvg9vd7/1,exclude,Three untreated mixes plus carbon dioxide conditioning.
+10.17632/4zfr7s92z3.1,https://data.mendeley.com/datasets/4zfr7s92z3/1,exclude,No ingredient masses for the paired ages.
+10.17632/ffkhy95btx.1,https://data.mendeley.com/datasets/ffkhy95btx/1,exclude,Large RAR not fully assessed. No verified complete paired series.
+10.17632/gz6xh68z3x.2,https://data.mendeley.com/datasets/gz6xh68z3x/2,exclude,Duplicate V1 archive with identical SHA-256.
+10.17632/hmwskpcb5z.1,https://data.mendeley.com/datasets/hmwskpcb5z/1,exclude,Five jute variants.
+10.17632/mmvp7g87sm.1,https://data.mendeley.com/datasets/mmvp7g87sm/1,exclude,PNG maps and proprietary DXPX files. No usable paired recipe table verified.
+10.17632/nssn4wk4v8.1,https://data.mendeley.com/datasets/nssn4wk4v8/1,exclude,Only retention and flow project identified.
+10.17632/v8dhsrcrk5.1,https://data.mendeley.com/datasets/v8dhsrcrk5/1,exclude,Test results without mix masses.
+10.17632/xzp3z3p497.1,https://data.mendeley.com/datasets/xzp3z3p497/1,exclude,Only one age in the strength column of Table 5.
+10.17632/n7fmt6kz2v.1,https://data.mendeley.com/datasets/n7fmt6kz2v/1,exclude,Literature and synthetic data.
+10.48662/daks-491,https://doi.org/10.48662/daks-491,exclude,Cement and water masses unresolved.
+10.71758/refodat.77,https://doi.org/10.71758/refodat.77,exclude,Public repository access challenge. No paired table verified.
+10.6084/m9.figshare.35211757,https://doi.org/10.6084/m9.figshare.35211757,exclude,Five mixtures.
+10.5281/zenodo.20771259,https://zenodo.org/records/20771259,exclude,Batch quantities without yield.
+10.5281/zenodo.23195218,https://zenodo.org/records/23195218,exclude,Four groups.
+10.5281/zenodo.23196431,https://zenodo.org/records/23196431,exclude,No complete paired recipes verified in result templates.
+10.5281/zenodo.23438204,https://zenodo.org/records/23438204,exclude,Total aggregate only. Fine and coarse not separable.
+10.5281/zenodo.23611592,https://zenodo.org/records/23611592,exclude,Mix masses unavailable.
+10.5281/zenodo.23643136,https://zenodo.org/records/23643136,exclude,Strengths at 28 and 91 days.
+10.5281/zenodo.23738170,https://zenodo.org/records/23738170,exclude,Four base compositions with two waters. No complete recipes verified.
+10.5281/zenodo.23855216,https://zenodo.org/records/23855216,exclude,Three series and acid exposure.
+10.5281/zenodo.24561855,https://zenodo.org/records/24561855,exclude,Five levels.
+10.5281/zenodo.24296868,https://zenodo.org/records/24296868,exclude,Acceptance tests without ingredient quantities.
+10.5281/zenodo.17222559,https://zenodo.org/records/17222559,exclude,Indonesian compilation. Independent source IDs not traceable.
+10.5281/zenodo.18169628,https://zenodo.org/records/18169628,exclude,Indonesian compilation. Independent source IDs not traceable.
+10.5281/zenodo.22139553,https://zenodo.org/records/22139553,exclude,Biochar compilation with unresolved study provenance and dosage units.
+10.5281/zenodo.23997766,https://zenodo.org/records/23997766,exclude,Percentages without complete quantities.
+10.5281/zenodo.25041507,https://zenodo.org/records/25041507,exclude,Day 28 strength only.
+10.5281/zenodo.19387776,https://zenodo.org/records/19387776,exclude,Pooled 4943 records without separable provenance. Fixed recipe in experimental workbook.
+10.5281/zenodo.23063275,https://zenodo.org/records/23063275,exclude,Four levels with day 28 data.
+10.5281/zenodo.22226469,https://zenodo.org/records/22226469,exclude,No downloadable data identified.
+10.5281/zenodo.22213682,https://zenodo.org/records/22213682,exclude,Five series.
+10.5281/zenodo.24869127,https://zenodo.org/records/24869127,exclude,Cement content and labels without complete recipes.
+10.5281/zenodo.18505120,https://zenodo.org/records/18505120,exclude,Published in 2021.
+10.5281/zenodo.19711598,https://zenodo.org/records/19711598,exclude,Five groups and conflicting units.
+10.5281/zenodo.20025517,https://zenodo.org/records/20025517,exclude,Five displayed mixtures without fine aggregate mass.
+10.5281/zenodo.21028906,https://zenodo.org/records/21028906,exclude,No accessible files identified.
+10.5281/zenodo.21550579,https://zenodo.org/records/21550579,exclude,Published in 2024.
+10.5281/zenodo.21580198,https://zenodo.org/records/21580198,exclude,Published in 2024.
+10.5281/zenodo.23342185,https://zenodo.org/records/23342185,exclude,Four mixtures.
+10.5281/zenodo.23358932,https://zenodo.org/records/23358932,exclude,Five base formulations before fiber variation.
+10.5281/zenodo.23921255,https://zenodo.org/records/23921255,exclude,Grading-only variants collapse to one bulk key.
+10.5281/zenodo.24549780,https://zenodo.org/records/24549780,exclude,Five base formulations before fiber variation.
+10.5281/zenodo.25053869,https://zenodo.org/records/25053869,exclude,Published in 2013.
+10.5281/zenodo.25053736,https://zenodo.org/records/25053736,exclude,Five mixtures.
+10.5281/zenodo.18292050,https://zenodo.org/records/18292050,exclude,Mix masses not identified.
+10.5281/zenodo.18377031,https://zenodo.org/records/18377031,exclude,Durability indices without usable paired strengths.
+10.5281/zenodo.18443805,https://zenodo.org/records/18443805,exclude,No complete kg per cubic metre recipes verified.
+10.5281/zenodo.19017110,https://zenodo.org/records/19017110,exclude,No extractable ingredient table verified.
+10.5281/zenodo.19785428,https://zenodo.org/records/19785428,exclude,Graphical results only.
+10.5281/zenodo.20426927,https://zenodo.org/records/20426927,exclude,Nine copper slag replacement levels collapse to two keys. Inconsistent SP descriptions.
+10.5281/zenodo.21426010,https://zenodo.org/records/21426010,exclude,Water to binder ratio without sufficient absolute masses.
+10.5281/zenodo.21578075,https://zenodo.org/records/21578075,exclude,No usable paired tables verified in available file format.
+10.5281/zenodo.22748444,https://zenodo.org/records/22748444,exclude,No complete day 7 table found.
+10.5281/zenodo.23336818,https://zenodo.org/records/23336818,exclude,Five mixtures.
+10.5281/zenodo.23358950,https://zenodo.org/records/23358950,exclude,Secondary reanalysis of another author's thesis experiment. Section 2.1 and reference 23.
+10.5281/zenodo.23495742,https://zenodo.org/records/23495742,exclude,Strengths at 1 and 28 days.
+10.5281/zenodo.23912545,https://zenodo.org/records/23912545,exclude,Table II SP only for four mixes and conflicting w/c values.
+10.5281/zenodo.24570756,https://zenodo.org/records/24570756,exclude,Five levels.
+10.5281/zenodo.24970991,https://zenodo.org/records/24970991,exclude,Modified plastics. Fewer than six independent untreated pairs verified.
+10.5281/zenodo.16089647,https://zenodo.org/records/16089647,exclude,Published 18 July 2025.
+10.5281/zenodo.16895311,https://zenodo.org/records/16895311,exclude,Large overlap with historical UCI including strengths and ages. Independent provenance absent.
+10.5281/zenodo.17434491,https://zenodo.org/records/17434491,exclude,Public record unavailable. HTTP 410.
+10.5281/zenodo.17441103,https://zenodo.org/records/17441103,exclude,No ingredient mass table identified for date palm fiber series.
+10.5281/zenodo.17472122,https://zenodo.org/records/17472122,exclude,Five formulations.
+10.5281/zenodo.17510162,https://zenodo.org/records/17510162,exclude,Five formulations.
+10.5281/zenodo.17597197,https://zenodo.org/records/17597197,exclude,Tables 1 and 2 conflict on mass basis and w/b. Ash quantities ambiguous.
+10.5281/zenodo.17731095,https://zenodo.org/records/17731095,exclude,Incomplete ingredient quantities.
+10.5281/zenodo.17926327,https://zenodo.org/records/17926327,exclude,No ingredient mass table identified.

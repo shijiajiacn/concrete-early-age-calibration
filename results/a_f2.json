@@ -1,0 +1,30 @@
+{
+  "79.56": [
+    [
+      "e2_main_benchmark.json",
+      "/same_mix_full_20x20/14d_k2/methods/CAHM/median_study_rel_reduction_pct",
+      79.56230698851675
+    ]
+  ],
+  "149.49": [],
+  "89.91": [],
+  "136.71": [
+    [
+      "e4_external_validation.json",
+      "/corpora/UCI/horizons/3d/distinct_mix/k5/methods/B3/mix_equal_MSE",
+      136.71165284027475
+    ]
+  ],
+  "64.08": [],
+  "96.46": [],
+  "113.94": [],
+  "107.18": [
+    [
+      "e4_external_validation.json",
+      "/corpora/UCI/horizons/3d/distinct_mix/k2/methods/B2_log/mix_equal_MSE_ci95/0",
+      107.18200430929974
+    ]
+  ],
+  "136.12": [],
+  "121.22": []
+}

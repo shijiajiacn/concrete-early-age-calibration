@@ -1,0 +1,6 @@
+# Exact versions of the archived runs (Python 3.12.10); see logs/versions.txt
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+matplotlib==3.11.2

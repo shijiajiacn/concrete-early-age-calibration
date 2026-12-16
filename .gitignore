@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+env*/
+# Regenerable model caches (built by code_repro/build_*_cache.py)
+results/cache_*.pkl
+logs/*_raw.pkl
+# Third-party full texts and raw downloads are never committed
+data/literature/
+data/journal/
+data/mdpi/
+data/primary/
+data/data/
+data/external_candidates/
+data/work_inputs/
+*.pdf.txt

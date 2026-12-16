@@ -1,0 +1,15 @@
+{
+  "chosen": "linear",
+  "files": {
+    "code_repro/cahm_core.py": "14ed219c268e7a1d5446dd75b1f78f62a74a54c40f4548c124867fa057fef438",
+    "code/transfer.py": "f63f1776d7ef2743e8a28196ace713132fcfb70ead4269281f9baa20ad374cbe",
+    "code/d_eval.py": "43d0dde06aef590e2021b09f4f1c0f809e0a76e0211c9e555551028bc9e21adc",
+    "code/freeze_models.py": "16c02ffa1b5edfd1d5f9460a4f7c6e3414f52c5e5c0b5843d623d1e0da8749a2",
+    "data/models_bccd.pkl": "5fcf0f7a3458845e2e80c49fa02bc0c16288e03bf67ddfec76fae9227f0eb9ed",
+    "data/harmonized.csv": "b926dc881ee25e00b5b193a73c9b7428f68048867b19c6634e66547784154772",
+    "data/ext_gxrb.csv": "45f9ca3564f3a1b5bfab4889b9be74f224e042f7b95dbe000ac2c6ea0f161238",
+    "data/ext_usdot.csv": "a7134763271efd34d11bac0ec921da4473b8a3c144c2150a6240ac89981545d3",
+    "data/raw_exclusions.json": "c33fe0799ccd61773aaa8641c28b53ca12f8d100cac2e808cac924c20e0505a7",
+    "results/c_frozen.json": "7df4173558d920332112f4911ce8015b5ac8e134f16787abb94220632316cb43"
+  }
+}

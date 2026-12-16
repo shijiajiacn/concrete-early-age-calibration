@@ -1,0 +1,300 @@
+doi,url,decision,reason
+10.3390/app152212076,https://www.mdpi.com/2076-3417/15/22/12076,exclude,Publisher PDF. Table 6 mortar only. Concrete strengths only plotted.
+10.3390/app16052508,https://www.mdpi.com/2076-3417/16/5/2508,exclude,Publisher PDF. Deterioration and exposure data. No untreated tabulated pairs identified.
+10.3390/app16104729,https://www.mdpi.com/2076-3417/16/10/4729,exclude,Publisher PDF. Three mixtures only in Tables 6 and 7.
+10.3390/app16199752,https://www.mdpi.com/2076-3417/16/19/9752,include,10 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/biomimetics10080515,https://pmc.ncbi.nlm.nih.gov/articles/PMC12383892/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/buildings15173059,https://www.mdpi.com/2075-5309/15/17/3059,exclude,Publisher PDF. Only one age in Table 10.
+10.3390/buildings15183428,https://www.mdpi.com/2075-5309/15/18/3428,exclude,Publisher PDF. Relative or exposure outcomes. No six pairs of untreated strengths identified.
+10.3390/buildings15193548,https://www.mdpi.com/2075-5309/15/19/3548,exclude,Publisher PDF. Table 4 only five variants sharing one key.
+10.3390/buildings15244465,https://www.mdpi.com/2075-5309/15/24/4465,exclude,Publisher PDF. Only plot in Figure 10. Table 7 gives aggregate factor effects.
+10.3390/buildings15244495,https://www.mdpi.com/2075-5309/15/24/4495,exclude,Publisher PDF. Table 4 additions leave at most two distinct keys. Water/cement inconsistent.
+10.3390/buildings16030509,https://www.mdpi.com/2075-5309/16/3/509,exclude,Publisher PDF. Table 4 reports batch kg without volume. Table 5 gives ranges.
+10.3390/buildings16071331,https://www.mdpi.com/2075-5309/16/7/1331,exclude,Publisher PDF. Three ash processing batches in Table 3 with the same rounded key.
+10.3390/buildings16071382,https://www.mdpi.com/2075-5309/16/7/1382,exclude,Publisher PDF. No tabulated mix-level paired strengths identified. Plots not read.
+10.3390/buildings16091767,https://www.mdpi.com/2075-5309/16/9/1767,exclude,Publisher PDF. Contradictory recipes between Tables 2 and 3. A1 fly ash plus MK equals 135/450 (0.30 versus 0.10). A8 binder inconsistent.
+10.3390/buildings16101996,https://www.mdpi.com/2075-5309/16/10/1996,exclude,Publisher PDF. Table 4 characterizes the cement. No six paired concrete recipes.
+10.3390/buildings16112206,https://www.mdpi.com/2075-5309/16/11/2206,exclude,Publisher PDF. Table 10 only 28 days.
+10.3390/buildings16152948,https://www.mdpi.com/2075-5309/16/15/2948,include,9 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/buildings16152957,https://www.mdpi.com/2075-5309/16/15/2957,exclude,"Publisher PDF. No mix-level paired strength table identified. Table 4 gives counts, plots not read."
+10.3390/buildings16183713,https://www.mdpi.com/2075-5309/16/18/3713,exclude,Publisher PDF. Only two mixtures in Tables 2 and 4.
+10.3390/buildings16214407,https://www.mdpi.com/2075-5309/16/21/4407,include,6 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/buildings16234744,https://www.mdpi.com/2075-5309/16/23/4744,exclude,Publisher PDF. No paired mix-level compressive strength table identified. Splitting or UPV plots insufficient.
+10.3390/buildings16244948,https://www.mdpi.com/2075-5309/16/24/4948,exclude,Publisher PDF. Only four mixtures in Tables 2 and 5.
+10.3390/gels12040318,https://pmc.ncbi.nlm.nih.gov/articles/PMC13115339/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/gels12110962,https://pmc.ncbi.nlm.nih.gov/articles/PMC13801846/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/infrastructures11020066,https://www.mdpi.com/2412-3811/11/2/66,exclude,Publisher PDF. Only four mixtures in Tables 6 and 10.
+10.3390/infrastructures11100357,https://www.mdpi.com/2412-3811/11/10/357,include,7 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/ma18153631,https://pmc.ncbi.nlm.nih.gov/articles/PMC12348553/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18153641,https://pmc.ncbi.nlm.nih.gov/articles/PMC12348505/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18153673,https://pmc.ncbi.nlm.nih.gov/articles/PMC12348902/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163754,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387318/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163757,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387844/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163776,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387600/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163795,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387405/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163801,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387856/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18163833,https://www.mdpi.com/1996-1944/18/16/3833,exclude,Publisher PDF. Fiber variation only. No tabulated pairs identified.
+10.3390/ma18163902,https://pmc.ncbi.nlm.nih.gov/articles/PMC12387637/,exclude,PMC tables. Table 4 gypsum and sand. One-day test.
+10.3390/ma18173951,https://pmc.ncbi.nlm.nih.gov/articles/PMC12429140/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18173970,https://pmc.ncbi.nlm.nih.gov/articles/PMC12429364/,exclude,PMC tables. Table 5 ISO sand cement mortar without coarse aggregate.
+10.3390/ma18174061,https://pmc.ncbi.nlm.nih.gov/articles/PMC12429402/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18174105,https://pmc.ncbi.nlm.nih.gov/articles/PMC12429714/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18174129,https://www.mdpi.com/1996-1944/18/17/4129,exclude,Publisher PDF. Table 4 factor-level matrix lacks absolute masses for the Table 5 paired strengths.
+10.3390/ma18174191,https://pmc.ncbi.nlm.nih.gov/articles/PMC12430422/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18174208,https://pmc.ncbi.nlm.nih.gov/articles/PMC12430554/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18184258,https://pmc.ncbi.nlm.nih.gov/articles/PMC12471386/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18184310,https://pmc.ncbi.nlm.nih.gov/articles/PMC12471694/,exclude,"PMC tables. Table 2 replacement variants share a rounded key. Table 6 maxima, not means."
+10.3390/ma18184387,https://pmc.ncbi.nlm.nih.gov/articles/PMC12471513/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18184388,https://pmc.ncbi.nlm.nih.gov/articles/PMC12471549/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18184410,https://pmc.ncbi.nlm.nih.gov/articles/PMC12471942/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194456,https://pmc.ncbi.nlm.nih.gov/articles/PMC12524912/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194483,https://pmc.ncbi.nlm.nih.gov/articles/PMC12525861/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194497,https://pmc.ncbi.nlm.nih.gov/articles/PMC12525361/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194522,https://pmc.ncbi.nlm.nih.gov/articles/PMC12525827/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194524,https://pmc.ncbi.nlm.nih.gov/articles/PMC12525593/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194525,https://pmc.ncbi.nlm.nih.gov/articles/PMC12525835/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18194623,https://pmc.ncbi.nlm.nih.gov/articles/PMC12526213/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18204657,https://pmc.ncbi.nlm.nih.gov/articles/PMC12565812/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18204659,https://pmc.ncbi.nlm.nih.gov/articles/PMC12565462/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18204722,https://pmc.ncbi.nlm.nih.gov/articles/PMC12566301/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18214906,https://pmc.ncbi.nlm.nih.gov/articles/PMC12609040/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18214985,https://pmc.ncbi.nlm.nih.gov/articles/PMC12608766/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18215009,https://pmc.ncbi.nlm.nih.gov/articles/PMC12608167/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18215035,https://pmc.ncbi.nlm.nih.gov/articles/PMC12610335/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18215045,https://pmc.ncbi.nlm.nih.gov/articles/PMC12609889/,exclude,PMC tables. Table 7 only 28 days.
+10.3390/ma18225116,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654115/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225157,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654505/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225183,https://www.mdpi.com/1996-1944/18/22/5183,include,8 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/ma18225195,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654807/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225197,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654563/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225206,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654723/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225221,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654452/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225223,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654410/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18225240,https://pmc.ncbi.nlm.nih.gov/articles/PMC12654465/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18235389,https://pmc.ncbi.nlm.nih.gov/articles/PMC12693226/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18235433,https://www.mdpi.com/1996-1944/18/23/5433,exclude,Publisher PDF. Table 13 has 7-day compression and 28-day flexure.
+10.3390/ma18245483,https://pmc.ncbi.nlm.nih.gov/articles/PMC12734840/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18245526,https://pmc.ncbi.nlm.nih.gov/articles/PMC12734803/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma18245648,https://pmc.ncbi.nlm.nih.gov/articles/PMC12734518/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010012,https://pmc.ncbi.nlm.nih.gov/articles/PMC12786520/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010014,https://pmc.ncbi.nlm.nih.gov/articles/PMC12786416/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010076,https://pmc.ncbi.nlm.nih.gov/articles/PMC12786715/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010098,https://pmc.ncbi.nlm.nih.gov/articles/PMC12786738/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010184,https://pmc.ncbi.nlm.nih.gov/articles/PMC12786854/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19010201,https://pmc.ncbi.nlm.nih.gov/articles/PMC12787055/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020226,https://pmc.ncbi.nlm.nih.gov/articles/PMC12843074/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020237,https://www.mdpi.com/1996-1944/19/2/237,exclude,Publisher PDF. Table 5 reports sand share by volume without aggregate masses. Worked example inconsistent on pp. 19–20.
+10.3390/ma19020264,https://pmc.ncbi.nlm.nih.gov/articles/PMC12843120/,exclude,PMC tables. Table 3 only three recipes.
+10.3390/ma19020306,https://pmc.ncbi.nlm.nih.gov/articles/PMC12842609/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020349,https://pmc.ncbi.nlm.nih.gov/articles/PMC12843180/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020393,https://pmc.ncbi.nlm.nih.gov/articles/PMC12842697/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020398,https://pmc.ncbi.nlm.nih.gov/articles/PMC12842695/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19020435,https://pmc.ncbi.nlm.nih.gov/articles/PMC12842910/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19030482,https://pmc.ncbi.nlm.nih.gov/articles/PMC12898528/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19030519,https://pmc.ncbi.nlm.nih.gov/articles/PMC12897949/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19030611,https://pmc.ncbi.nlm.nih.gov/articles/PMC12897858/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19040645,https://pmc.ncbi.nlm.nih.gov/articles/PMC12941764/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19040690,https://pmc.ncbi.nlm.nih.gov/articles/PMC12941583/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19040724,https://pmc.ncbi.nlm.nih.gov/articles/PMC12942403/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19040765,https://pmc.ncbi.nlm.nih.gov/articles/PMC12941625/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19040814,https://pmc.ncbi.nlm.nih.gov/articles/PMC12941514/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19050922,https://pmc.ncbi.nlm.nih.gov/articles/PMC12986060/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19050996,https://pmc.ncbi.nlm.nih.gov/articles/PMC12985485/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19051004,https://pmc.ncbi.nlm.nih.gov/articles/PMC12985835/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19051011,https://pmc.ncbi.nlm.nih.gov/articles/PMC12986340/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19051023,https://pmc.ncbi.nlm.nih.gov/articles/PMC12985496/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19051038,https://pmc.ncbi.nlm.nih.gov/articles/PMC12985750/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19051042,https://pmc.ncbi.nlm.nih.gov/articles/PMC12986364/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19061050,https://www.mdpi.com/1996-1944/19/6/1050,exclude,Publisher PDF. Table 12 only two pairs. Other strengths shown in plots. Admixture volume without unambiguous density.
+10.3390/ma19061058,https://pmc.ncbi.nlm.nih.gov/articles/PMC13027928/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19061067,https://pmc.ncbi.nlm.nih.gov/articles/PMC13027903/,exclude,PMC tables. Table 7 one compressive response per mix without age pairs.
+10.3390/ma19061081,https://pmc.ncbi.nlm.nih.gov/articles/PMC13027734/,exclude,PMC tables. Table 3 percentage changes only.
+10.3390/ma19061090,https://pmc.ncbi.nlm.nih.gov/articles/PMC13028290/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19061190,https://pmc.ncbi.nlm.nih.gov/articles/PMC13028048/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19061218,https://pmc.ncbi.nlm.nih.gov/articles/PMC13027813/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19061248,https://pmc.ncbi.nlm.nih.gov/articles/PMC13027666/,exclude,PMC tables. Cement characterization. No six paired concrete results identified.
+10.3390/ma19061259,https://pmc.ncbi.nlm.nih.gov/articles/PMC13028027/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19071359,https://pmc.ncbi.nlm.nih.gov/articles/PMC13073874/,exclude,PMC tables. Table 8 different response types rather than two age-specific compressive strengths.
+10.3390/ma19071361,https://pmc.ncbi.nlm.nih.gov/articles/PMC13073561/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19071430,https://pmc.ncbi.nlm.nih.gov/articles/PMC13074703/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19071463,https://pmc.ncbi.nlm.nih.gov/articles/PMC13074670/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081493,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117814/,exclude,PMC tables. Table 8 single recipe varying steel fibers. Tables 10 and 15 lack six distinct absolute formulations.
+10.3390/ma19081517,https://pmc.ncbi.nlm.nih.gov/articles/PMC13118025/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081541,https://pmc.ncbi.nlm.nih.gov/articles/PMC13118253/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081544,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117753/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081546,https://pmc.ncbi.nlm.nih.gov/articles/PMC13118062/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081600,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117271/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081616,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117827/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081622,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117690/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19081658,https://pmc.ncbi.nlm.nih.gov/articles/PMC13117107/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19091683,https://www.mdpi.com/1996-1944/19/9/1683,exclude,Publisher PDF. Table 3 reports 7 days. Only one optimal 28-day test identified.
+10.3390/ma19091698,https://pmc.ncbi.nlm.nih.gov/articles/PMC13164547/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19091737,https://pmc.ncbi.nlm.nih.gov/articles/PMC13165022/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19091750,https://pmc.ncbi.nlm.nih.gov/articles/PMC13165198/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19091756,https://pmc.ncbi.nlm.nih.gov/articles/PMC13164771/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19091815,https://pmc.ncbi.nlm.nih.gov/articles/PMC13164973/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19101928,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208491/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19101952,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208868/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19101974,https://pmc.ncbi.nlm.nih.gov/articles/PMC13209083/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19101977,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208290/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19101995,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208463/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19102003,https://www.mdpi.com/1996-1944/19/10/2003,exclude,Publisher PDF. Table 3 only four variants with a shared rounded key.
+10.3390/ma19102079,https://pmc.ncbi.nlm.nih.gov/articles/PMC13209061/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19102149,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208763/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19102155,https://pmc.ncbi.nlm.nih.gov/articles/PMC13208965/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112187,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258659/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112193,https://pmc.ncbi.nlm.nih.gov/articles/PMC13257500/,exclude,PMC tables. Powder identities omitted in rounded key. Table 5 has five distinct keys.
+10.3390/ma19112235,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258634/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112257,https://pmc.ncbi.nlm.nih.gov/articles/PMC13257529/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112269,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258324/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112277,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258230/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112329,https://pmc.ncbi.nlm.nih.gov/articles/PMC13257667/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112330,https://pmc.ncbi.nlm.nih.gov/articles/PMC13257701/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112391,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258137/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19112426,https://pmc.ncbi.nlm.nih.gov/articles/PMC13258434/,exclude,PMC tables. Table 2 has three OPC recipes. Low-carbon variants duplicate rounded signatures.
+10.3390/ma19122432,https://pmc.ncbi.nlm.nih.gov/articles/PMC13301419/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19122472,https://pmc.ncbi.nlm.nih.gov/articles/PMC13302291/,exclude,PMC tables. Table 6 gives unit weights. No table of six strength pairs identified.
+10.3390/ma19132686,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363589/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132698,https://pmc.ncbi.nlm.nih.gov/articles/PMC13362585/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132712,https://pmc.ncbi.nlm.nih.gov/articles/PMC13362665/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132752,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363502/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132770,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363671/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132865,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363702/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19132871,https://www.mdpi.com/1996-1944/19/13/2871,exclude,Publisher PDF. Table 3 masses inconsistent with Table 7 dry density. S1 sums to 1215.5 kg/m³ before drying versus 2089 kg/m³ dry. No rescaling.
+10.3390/ma19132921,https://pmc.ncbi.nlm.nih.gov/articles/PMC13362607/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19142948,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413016/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19142962,https://pmc.ncbi.nlm.nih.gov/articles/PMC13412610/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19142997,https://pmc.ncbi.nlm.nih.gov/articles/PMC13412814/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19143026,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413440/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19143067,https://www.mdpi.com/1996-1944/19/14/3067,exclude,Publisher PDF. Tables 2 and 8 have only three mixtures.
+10.3390/ma19143077,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413510/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19143100,https://pmc.ncbi.nlm.nih.gov/articles/PMC13414418/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19143130,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413939/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19143142,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413750/,exclude,PMC tables. Table 5 only three recipes.
+10.3390/ma19153198,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467193/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153218,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467240/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153228,https://pmc.ncbi.nlm.nih.gov/articles/PMC13466217/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153229,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467133/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153238,https://www.mdpi.com/1996-1944/19/15/3238,exclude,"Publisher PDF. Tables 8, 10, 13 and 15 repeat aggregate treatment variants with at most two identifiable keys."
+10.3390/ma19153287,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467401/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153289,https://pmc.ncbi.nlm.nih.gov/articles/PMC13468577/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153328,https://www.mdpi.com/1996-1944/19/15/3328,exclude,"Publisher PDF. Table 8 only reports 1, 3 and 28 days."
+10.3390/ma19153331,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467737/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19153342,https://pmc.ncbi.nlm.nih.gov/articles/PMC13468107/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163404,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514378/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163436,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514547/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163441,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514511/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163467,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514994/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163469,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514672/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163486,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514799/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163512,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514375/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163517,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514186/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19163557,https://www.mdpi.com/1996-1944/19/16/3557,exclude,Publisher PDF. Figure 3 only. No tabulated paired strengths identified.
+10.3390/ma19163562,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514395/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173601,https://pmc.ncbi.nlm.nih.gov/articles/PMC13566061/,exclude,PMC tables. Review article.
+10.3390/ma19173602,https://pmc.ncbi.nlm.nih.gov/articles/PMC13566848/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173607,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567153/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173675,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567696/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173686,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567265/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173688,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567561/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173704,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567120/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173705,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567173/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19173714,https://www.mdpi.com/1996-1944/19/17/3714,exclude,Publisher PDF. Only three trial mixes in Table 5.
+10.3390/ma19173794,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567018/,exclude,PMC tables. Tables 1 and 5 only four mixtures in wt%.
+10.3390/ma19173809,https://pmc.ncbi.nlm.nih.gov/articles/PMC13567604/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183813,https://www.mdpi.com/1996-1944/19/18/3813,exclude,Publisher PDF. Table 3 only four recipes.
+10.3390/ma19183845,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608629/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183880,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608760/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183895,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608834/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183899,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608697/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183905,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608511/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183947,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608757/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183963,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608460/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19183998,https://pmc.ncbi.nlm.nih.gov/articles/PMC13609894/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19184009,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608659/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19184028,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608801/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19194060,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666514/,exclude,PMC tables. Table 3 only 28 days.
+10.3390/ma19194072,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666525/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19194133,https://pmc.ncbi.nlm.nih.gov/articles/PMC13665808/,exclude,"PMC tables. Tables 2–5. Two control recipes. Replacement group means pool different types of limestone, with no single comparable reference in those groups."
+10.3390/ma19194164,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666463/,exclude,PMC tables. Table 9 freeze–thaw results. No untreated paired strength table identified.
+10.3390/ma19194185,https://www.mdpi.com/1996-1944/19/19/4185,exclude,Publisher PDF. Only four pairs in Table 9.
+10.3390/ma19194212,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666468/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19194215,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666016/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19194239,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666072/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19194250,https://pmc.ncbi.nlm.nih.gov/articles/PMC13666462/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19204321,https://pmc.ncbi.nlm.nih.gov/articles/PMC13707136/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19204350,https://pmc.ncbi.nlm.nih.gov/articles/PMC13706992/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19204426,https://pmc.ncbi.nlm.nih.gov/articles/PMC13707099/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214508,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764609/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214523,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764611/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214532,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764410/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214554,https://pmc.ncbi.nlm.nih.gov/articles/PMC13763950/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214570,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764219/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214598,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764799/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214615,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764650/,exclude,PMC tables. Table 4 one age.
+10.3390/ma19214624,https://pmc.ncbi.nlm.nih.gov/articles/PMC13764940/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214640,https://pmc.ncbi.nlm.nih.gov/articles/PMC13765273/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214668,https://pmc.ncbi.nlm.nih.gov/articles/PMC13765302/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19214740,https://www.mdpi.com/1996-1944/19/21/4740,exclude,Publisher PDF. Table 5 early strengths for mortar only. Table 7 concrete has only 28 days.
+10.3390/ma19224783,https://pmc.ncbi.nlm.nih.gov/articles/PMC13804935/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224797,https://pmc.ncbi.nlm.nih.gov/articles/PMC13804846/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224821,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806167/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224831,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806252/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224847,https://pmc.ncbi.nlm.nih.gov/articles/PMC13805740/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224877,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806236/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19224880,https://pmc.ncbi.nlm.nih.gov/articles/PMC13805858/,exclude,PMC tables. Table 8 only 28 days.
+10.3390/ma19234963,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860677/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19234976,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860032/,exclude,"PMC tables. Table 1 five recipes, no coarse aggregate."
+10.3390/ma19234990,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860223/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19235001,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860138/,exclude,PMC tables. Tables 2 and 3 only three laboratory and two plant mixes.
+10.3390/ma19235026,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860654/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19235087,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860437/,exclude,"PMC tables. Table 2 five mixes, no coarse aggregate."
+10.3390/ma19235106,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860763/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19235139,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860278/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19235185,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860577/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/ma19245234,https://www.mdpi.com/1996-1944/19/24/5234,include,16 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/microorganisms14071425,https://pmc.ncbi.nlm.nih.gov/articles/PMC13413557/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/molecules31234445,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860909/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/nano15161254,https://pmc.ncbi.nlm.nih.gov/articles/PMC12388567/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/nano15181423,https://pmc.ncbi.nlm.nih.gov/articles/PMC12472255/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/nano16130824,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363687/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/nano16201330,https://pmc.ncbi.nlm.nih.gov/articles/PMC13707941/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/nano16231527,https://pmc.ncbi.nlm.nih.gov/articles/PMC13860658/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17182471,https://pmc.ncbi.nlm.nih.gov/articles/PMC12473786/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17182530,https://pmc.ncbi.nlm.nih.gov/articles/PMC12473474/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17192645,https://pmc.ncbi.nlm.nih.gov/articles/PMC12526896/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17202731,https://pmc.ncbi.nlm.nih.gov/articles/PMC12567245/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17212866,https://pmc.ncbi.nlm.nih.gov/articles/PMC12609999/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym17212910,https://pmc.ncbi.nlm.nih.gov/articles/PMC12610654/,exclude,PMC tables. Table 3 reports one cube strength per mix without age pairs.
+10.3390/polym17243274,https://pmc.ncbi.nlm.nih.gov/articles/PMC12737116/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18010055,https://pmc.ncbi.nlm.nih.gov/articles/PMC12787401/,exclude,PMC tables. Table 2 only three strength groups.
+10.3390/polym18030364,https://pmc.ncbi.nlm.nih.gov/articles/PMC12899114/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18040503,https://pmc.ncbi.nlm.nih.gov/articles/PMC12944501/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18070841,https://pmc.ncbi.nlm.nih.gov/articles/PMC13074330/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18070873,https://pmc.ncbi.nlm.nih.gov/articles/PMC13074864/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18080933,https://pmc.ncbi.nlm.nih.gov/articles/PMC13120603/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18080988,https://pmc.ncbi.nlm.nih.gov/articles/PMC13120382/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18101153,https://pmc.ncbi.nlm.nih.gov/articles/PMC13210907/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18101217,https://pmc.ncbi.nlm.nih.gov/articles/PMC13211263/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18101263,https://pmc.ncbi.nlm.nih.gov/articles/PMC13211088/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18111383,https://pmc.ncbi.nlm.nih.gov/articles/PMC13259360/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18121470,https://pmc.ncbi.nlm.nih.gov/articles/PMC13306818/,exclude,PMC tables. Table 8 geopolymer concrete.
+10.3390/polym18131587,https://pmc.ncbi.nlm.nih.gov/articles/PMC13363793/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18141681,https://pmc.ncbi.nlm.nih.gov/articles/PMC13431387/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18151825,https://pmc.ncbi.nlm.nih.gov/articles/PMC13467966/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18172105,https://pmc.ncbi.nlm.nih.gov/articles/PMC13568195/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18172112,https://pmc.ncbi.nlm.nih.gov/articles/PMC13568454/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18182192,https://pmc.ncbi.nlm.nih.gov/articles/PMC13611194/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18182227,https://pmc.ncbi.nlm.nih.gov/articles/PMC13611017/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18202462,https://pmc.ncbi.nlm.nih.gov/articles/PMC13708945/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18212614,https://pmc.ncbi.nlm.nih.gov/articles/PMC13765550/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18222901,https://pmc.ncbi.nlm.nih.gov/articles/PMC13807987/,exclude,PMC tables. Table 6 polymer concrete with one compressive response per mix.
+10.3390/polym18232982,https://pmc.ncbi.nlm.nih.gov/articles/PMC13861430/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/polym18233038,https://pmc.ncbi.nlm.nih.gov/articles/PMC13861812/,exclude,PMC tables. Impact tests. Table 5 concrete 28 days only.
+10.3390/polym18233052,https://pmc.ncbi.nlm.nih.gov/articles/PMC13861689/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/s25164903,https://pmc.ncbi.nlm.nih.gov/articles/PMC12389823/,exclude,PMC table screen. No qualifying 7- and 28-day strength pairs by mix recognized in indexed tables. No full-PDF adjudication.
+10.3390/su17188258,https://www.mdpi.com/2071-1050/17/18/8258,exclude,Publisher PDF. Table 2 control 3.83 kg versus Table 4 4.50 L. SP reported by volume without unambiguous conversion.
+10.3390/su18041889,https://www.mdpi.com/2071-1050/18/4/1889,exclude,"Publisher PDF. Only three recipes in Tables 5, 6 and 8."
+10.3390/su18125848,https://www.mdpi.com/2071-1050/18/12/5848,include,10 distinct eligible pairs before cross-source checks. See qc_mdpi.md.
+10.3390/su18136632,https://www.mdpi.com/2071-1050/18/13/6632,exclude,Publisher PDF. Six apparent paired mixes disqualified on review. Section 3.1.7 mentions iron oxide pigment omitted from the dosage table (Table 4).
+10.3390/su182312300,https://www.mdpi.com/2071-1050/18/23/12300,exclude,"Publisher PDF. Table 5 has five recipes, laboratory batch yield unverified."

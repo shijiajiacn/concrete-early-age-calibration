@@ -1,0 +1,97 @@
+{
+  "timestamp_utc": "2026-12-14T16:05:56.043532+00:00",
+  "prereg_v11_sha256": "095deaee58f807bc8c67643390a2f2862e2bcbb12c5ec332d8ff59830f89358f",
+  "prereg_v11_1_sha256": "31285c43af2eb8695b2bb28f7a58b2ed8277368e5265fb9be9bf8a91c148ce98",
+  "checks": {
+    "all_v11_1_prereg_sha_match": true,
+    "v11_0_audit_preserved_passed": true,
+    "cahm_G_all_100folds_pd": true,
+    "cahm_G_oof_exact_match": true,
+    "e2_cahm_bma_eval_pd": true,
+    "e4_source_G_L_pd": true,
+    "e4b_all_15_holdouts_pd": true,
+    "zero_nans_all_v11_1_jsons": true,
+    "paired_diff_identity_ok": true,
+    "theorem2_exact_identity_lt_1e12": true,
+    "pythonhashseed_0_vs_1_cahm_bma_bitwise_identical": true
+  },
+  "max_paired_diff_err": 4.547473508864641e-13,
+  "theorem2_exact_err": 0.0,
+  "nan_hits": {
+    "cahm_g_summary": [],
+    "e2": [],
+    "e5": [],
+    "e4": [],
+    "t12": [],
+    "e4b": []
+  },
+  "primary_5test_holm_family": [
+    {
+      "endpoint": "P1_BCCD_7d_k3_vs_B0",
+      "delta_MSE": -94.53487700130229,
+      "ci95": [
+        -140.26117837601603,
+        -56.19600332203068
+      ],
+      "p_boot_raw": 0.0,
+      "p_boot_conservative": 0.0004997501249375312,
+      "p_holm_raw": 0.0,
+      "p_holm_conservative": 0.002498750624687656,
+      "passes_alpha_0_05": true
+    },
+    {
+      "endpoint": "P2_BCCD_7d_k3_vs_B2_log",
+      "delta_MSE": -6.501400692430727,
+      "ci95": [
+        -11.179769788452141,
+        -1.6731590380997376
+      ],
+      "p_boot_raw": 0.005,
+      "p_boot_conservative": 0.005,
+      "p_holm_raw": 0.01,
+      "p_holm_conservative": 0.01,
+      "passes_alpha_0_05": true
+    },
+    {
+      "endpoint": "P3a_UCI_blind_7d_k3_vs_B0",
+      "delta_MSE": -93.00464708728899,
+      "ci95": [
+        -114.67812447948103,
+        -72.00545562730494
+      ],
+      "p_boot_raw": 0.0,
+      "p_boot_conservative": 0.0004997501249375312,
+      "p_holm_raw": 0.0,
+      "p_holm_conservative": 0.002498750624687656,
+      "passes_alpha_0_05": true
+    },
+    {
+      "endpoint": "P3b_GXRB_blind_7d_k3_vs_B0",
+      "delta_MSE": -7.793796393752345,
+      "ci95": [
+        -10.616705143161084,
+        -5.216092874620595
+      ],
+      "p_boot_raw": 0.0,
+      "p_boot_conservative": 0.0004997501249375312,
+      "p_holm_raw": 0.0,
+      "p_holm_conservative": 0.002498750624687656,
+      "passes_alpha_0_05": true
+    },
+    {
+      "endpoint": "P3c_USDOT_blind_7d_k3_vs_B0",
+      "delta_MSE": -9.122291398411665,
+      "ci95": [
+        -18.316488204937865,
+        0.0158100614748607
+      ],
+      "p_boot_raw": 0.052,
+      "p_boot_conservative": 0.052,
+      "p_holm_raw": 0.052,
+      "p_holm_conservative": 0.052,
+      "passes_alpha_0_05": false
+    }
+  ],
+  "n_primary_endpoints_passed": 4,
+  "ALL_AUDIT_CHECKS_PASSED": true
+}
